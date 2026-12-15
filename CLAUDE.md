@@ -44,15 +44,22 @@ Colorida, delicada, vintage, botánica y veraniega.
 
 ## Instagram: reglas acordadas
 - **Sin precios ni cantidades** en Instagram: eso va en la web. Instagram es la vitrina.
-- Formato feed: 1080×1440. Carrusel de 2 imágenes por collar (foto con etiqueta + placa con nombre y frase), o carruseles por familia de color (ej. "los verdes").
+- Formato feed: 1080×1440 (3:4). **Un collar = una sola imagen**: la foto con un cartel crema redondeado (kicker "COLLAR", nombre en rosa serif, frase). Cada collar aparece **una sola vez** en el feed (sin duplicar); las historias sí pueden repetir.
+- Los collares se agrupan en **carruseles por familia de color**: los verdes (Uva, Almendra, Oliva, Menta), azules y blancos (Océano, Marea, Nácar, Fresia + el azul petróleo con piedritas verdes, sin nombre aún), los cálidos (Aurora, Terra, Mix). El nombre de la familia va en la descripción, no en la primera imagen.
+- **Feed (opción B elegida)**: primer post = una sola imagen "Colección Relanzamiento / Piezas únicas hechas a mano / logo real" (sin punto final, sin "deslizá"), **fijada** en el perfil. Cada carrusel arranca con un collar (no con un cartel rosa), para que la grilla muestre las joyas.
+- Cartel de los collares: forma A (redondeado), mismo tamaño en todos (alto fijo de 2 renglones).
+- **Fotos de la modelo: recortadas por debajo de los labios**, todas parejas en 3:4. Pendiente aplicarlo a las demás familias.
+- Descripciones: ubicación Mercedes y hashtags `#sempiterno #collaresartesanales #mostacillas #accesoriosartesanales #hechoamano #mercedesbsas`.
+- Publicación: la portada primero (se fija), el carrusel unas 2–3 h después; luego ~3 posts/semana, de tarde-noche (~20–21 h, verificar en estadísticas).
 - Historias: se necesitaría formato 1080×1920 (las placas actuales son solo para feed).
 - Ritmo: ~3 posts por semana; el resto de los productos va a historias y destacadas.
 - Tono: cercano, poético y referencial, **no** descriptivo ni explícito (no "es marrón con..."). Evitar "arcoíris", "caracola" como nombre, y comparaciones tipo "suave como una ola".
 - Idea futura: video de ella hablando para el anuncio de la web.
 
 ## Nombres de las piezas
-Collares: **Océano** (blanco y azul con cuenta marmolada), **Aurora** (naranja y lila trenzados), **Oliva** (verdes y perla), **Terra** (madera oscura), **Marea** (azules, lilas y cuentas rayadas), **Fresia** (blanco con detalles lila), **Nácar** (blanco con toques azul verdoso), **Mix** (multicolor fino). Otros que ya figuran en la web: pistacho y perla, lima y lila con flores, lima y violeta, verde menta, cristal rosa y lila, negro con caracol. Corbatines ("mil vueltas"): largos, se atan como se quiera; el multicolor se llama "corbatín multicolor".
+Collares: **Océano** (blanco y azul con cuenta marmolada), **Aurora** (naranja y lila trenzados), **Oliva** (verdes y perla), **Terra** (madera oscura), **Marea** (azules, lilas y cuentas rayadas), **Fresia** (blanco con detalles lila), **Nácar** (blanco con toques azul verdoso), **Mix** (multicolor fino). Renombrados: pistacho y perla → **Almendra**; lima y lila con flores → **Uva**; verde menta → **Menta**. Otros que ya figuran en la web: cristal rosa y lila, negro con caracol. Corbatines ("mil vueltas"): largos, se atan como se quiera; el multicolor se llama "corbatín multicolor".
 
-Textos aprobados: Océano "Mitad espuma, mitad fondo del mar. Lo que se ve y lo que no." · Oliva "Todos los verdes de un jardín después de la lluvia." · Marea "Lo que la marea fue dejando en la orilla. Nada combina, todo combina." · Mix "Una cuenta de cada color. Ninguna se repite igual." En revisión: Terra, Fresia, Nácar, Aurora.
+Textos aprobados (verdes, listos): Uva "Los colores de un racimo bajo el sol de verano." · Almendra "Los blancos suaves y los verdes tiernos de un almendro en flor." · Menta "Frescura, simpleza y elegancia." ·
+Otros textos aprobados: Océano "Mitad espuma, mitad fondo del mar. Lo que se ve y lo que no." · Oliva "Todos los verdes de un jardín después de la lluvia." · Marea "Lo que la marea fue dejando en la orilla. Nada combina, todo combina." · Mix "Una cuenta de cada color. Ninguna se repite igual." En revisión: Terra, Fresia, Nácar, Aurora.
 
 Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, collar de mostacillas, hecho a mano.
