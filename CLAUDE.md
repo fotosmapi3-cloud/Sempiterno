@@ -30,3 +30,29 @@ Colorida, delicada, vintage, botánica y veraniega.
 - Logo, paleta y fotos (subirlos al repo).
 - Lista de productos con precio y cantidad.
 - Número de WhatsApp, Instagram y datos de envío/retiro.
+
+## Notas posteriores (sesión de contenido)
+- La **web se construye en otra conversación**, no en este repo. Esta sesión se ocupa del **contenido para Instagram**.
+- Quedan **pocas piezas de resina** (últimas unidades); el grueso del stock son collares de mostacillas y algunas piedras, más otros collares de otra variedad.
+- El Instagram (`sempiterno.resina`, ~886 seguidores, lema "Naturaleza que dura por siempre") estuvo parado ~1 año y medio. Se reactiva con un **relanzamiento desde cero**, hecho en casa, con stock limitado: cuando se termina, se termina.
+- Público local: Mercedes, Buenos Aires (retiro en su casa o envío).
+
+## Identidad visual (del logo real)
+- Rosa frambuesa ~`#D4476B`, fondo rosa muy claro con textura granulada, hojas rosas arriba como marco, ramita con flores.
+- Tipografía del logo: serif gruesa en minúsculas. Para las placas se usan Young Serif (títulos) y DM Sans (texto).
+- El rosa va en las gráficas sobre fondo claro; sobre las fotos (oscuras) se usa una etiqueta crema con el nombre en rosa.
+
+## Instagram: reglas acordadas
+- **Sin precios ni cantidades** en Instagram: eso va en la web. Instagram es la vitrina.
+- Formato feed: 1080×1440. Carrusel de 2 imágenes por collar (foto con etiqueta + placa con nombre y frase), o carruseles por familia de color (ej. "los verdes").
+- Historias: se necesitaría formato 1080×1920 (las placas actuales son solo para feed).
+- Ritmo: ~3 posts por semana; el resto de los productos va a historias y destacadas.
+- Tono: cercano, poético y referencial, **no** descriptivo ni explícito (no "es marrón con..."). Evitar "arcoíris", "caracola" como nombre, y comparaciones tipo "suave como una ola".
+- Idea futura: video de ella hablando para el anuncio de la web.
+
+## Nombres de las piezas
+Collares: **Océano** (blanco y azul con cuenta marmolada), **Aurora** (naranja y lila trenzados), **Oliva** (verdes y perla), **Terra** (madera oscura), **Marea** (azules, lilas y cuentas rayadas), **Fresia** (blanco con detalles lila), **Nácar** (blanco con toques azul verdoso), **Mix** (multicolor fino). Otros que ya figuran en la web: pistacho y perla, lima y lila con flores, lima y violeta, verde menta, cristal rosa y lila, negro con caracol. Corbatines ("mil vueltas"): largos, se atan como se quiera; el multicolor se llama "corbatín multicolor".
+
+Textos aprobados: Océano "Mitad espuma, mitad fondo del mar. Lo que se ve y lo que no." · Oliva "Todos los verdes de un jardín después de la lluvia." · Marea "Lo que la marea fue dejando en la orilla. Nada combina, todo combina." · Mix "Una cuenta de cada color. Ninguna se repite igual." En revisión: Terra, Fresia, Nácar, Aurora.
+
+Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, collar de mostacillas, hecho a mano.
