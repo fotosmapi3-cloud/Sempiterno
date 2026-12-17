@@ -69,10 +69,11 @@ Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, c
 
 
 ## Web (sesión 2026-12-17)
-- Ahora la **web se arma en este repo** (la otra conversación ya no es la vía). Sitio estático en la raíz: `index.html`, `css/style.css`, `js/main.js`, `products.json`, `img/`.
-- Hosting: GitHub Pages (Settings > Pages > rama a publicar, carpeta raíz). Objetivo: lanzar este fin de semana o la semana próxima.
-- `products.json` manda: por producto `precio` (número o null) y `stock` (número o null; 0 = agotado, 1 = "Última unidad", null = no se muestra cantidad). `config.whatsapp` (formato 549...) está vacío: mientras esté vacío, el botón manda al DM de Instagram.
-- Productos cargados (16): Uva lisa y con florcitas, Almendra, Oliva, Menta, Bouquet, Ámbar, Fresia, Bahía, Amatista (tres piedras / racimo), Océano, Marea, Aurora, Terra, Mix. Faltan: azul petróleo y azul marmolado (sin nombre), rojo, craquelado, resinas (corazón, redondo, flor prensada), corbatines, pulseras, anillos.
+- La web real es **un solo `index.html`** (CSS y JS adentro, estilo Fraunces + DM Sans, rosa #C4486A, carrito que arma el pedido por WhatsApp, puntos de stock). Venía de otra conversación; acá se integró y se trabaja en `index.html` + `img/`. Versión original completa publicada en otra conversación como artifact (fotos embebidas).
+- Datos en el array `PRODUCTOS_TODOS` dentro del script. `oculto:true` esconde un producto (se usa para los que aún no tienen foto). `WHATSAPP` está vacío: mientras tanto el botón manda al DM de Instagram.
+- **Precio: collares de mostacillas cortos $7.000** (decisión del 2026-12-17). Corbatines, resina, pulseras y anillos conservan los precios de la versión anterior hasta que se confirmen.
+- Visibles (16, con foto recortada 3:4 en `img/`): Uva lisa y con florcitas, Almendra, Oliva, Menta, Bouquet, Ámbar, Fresia, Bahía, Amatista (tres piedras / racimo), Océano, Marea, Aurora, Terra, Mix. Stocks tomados de la versión anterior, a verificar (Amatistas y Mix).
+- Ocultos hasta tener fotos: cristal rosa y lila, negro con caracol, celeste y blanco, turquesa, negros, corazones de cordón, blanco, resinas, corbatines, pulseras, anillos. Pendiente: sacar esas fotos del artifact original o pedirle nuevas.
 - Nombres y frases nuevos: Bouquet "La alegría de un bosque lleno de pequeñas flores" · Ámbar "El equilibrio de una combinación dulce y delicada" · Fresia "Sutiles destellos de lila sobre la pureza del blanco" · Bahía (antes Nácar) "La serenidad de las aguas claras entre pequeños detalles azules" · Amatista "La belleza de las piedras naturales".
-- Carrusel Blancos (Bouquet, Ámbar, Fresia, Bahía, Amatista doble) listo para subir. Próximo en Instagram: azules, cálidos, resina, corbatines.
-- Destacadas planeadas: Mostacillas, Resina, Pulseras, Anillos, Cómo comprar, Ustedes (portadas generadas).
+- Hosting: GitHub Pages (Settings > Pages). Objetivo: lanzar este fin de semana o la semana próxima.
+- Instagram: carrusel Blancos listo (Bouquet, Ámbar, Fresia, Bahía, Amatista doble). Próximo: azules (Océano, Marea, azul petróleo y azul marmolado sin nombre), cálidos, resina, corbatines. Destacadas planeadas: Mostacillas, Resina, Pulseras, Anillos, Cómo comprar, Ustedes.

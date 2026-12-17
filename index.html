@@ -1,62 +1,582 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sempiterno · Accesorios artesanales</title>
-<meta name="description" content="Collares de mostacillas hechos a mano en Mercedes, Buenos Aires. Piezas únicas, stock limitado. Naturaleza que dura por siempre.">
+<title>Sempiterno</title>
+<meta name="description" content="Collares de mostacillas hechos a mano en Mercedes, Buenos Aires. Piezas únicas, stock limitado.">
 <meta property="og:title" content="Sempiterno · Accesorios artesanales">
 <meta property="og:description" content="Piezas únicas hechas a mano. Cuando se terminan, se terminan.">
 <meta property="og:image" content="img/bouquet.jpg">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Parisienne&family=Young+Serif&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Plan: tienda de una sola hoja, pensada para celular. Rosa frambuesa del logo sobre un blanco rosado,
+   catalogo de 2 columnas en telefono y 3 en pantalla grande. Detalle propio: la fila de "mostacillas" que muestra cuantas unidades quedan. */
+:root{
+  --bg:#FBF3F1;
+  --paper:#FFFFFF;
+  --ink:#3A1F2B;
+  --ink-soft:#7A5A66;
+  --brand:#C4486A;
+  --brand-deep:#9E3354;
+  --blush:#F6E1E4;
+  --line:#EBD3D6;
+  --clay:#B5573A;
+  --ok:#2F7A5B;
+  --font-display:"Fraunces", Georgia, "Times New Roman", serif;
+  --font-body:"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+
+/* Header */
+.top{position:sticky;top:0;z-index:20;background:rgba(251,243,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+.brand img{height:56px;width:auto}
+.nav{display:flex;align-items:center;gap:22px}
+.nav a{text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-deep)}
+.nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.cart-btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--brand);background:transparent;color:var(--brand-deep);padding:9px 16px;border-radius:999px;font-weight:700;font-size:14px}
+.cart-btn:hover{background:var(--brand);color:#fff}
+.cart-btn .n{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--brand);color:#fff;font-size:12px}
+.cart-btn:hover .n{background:#fff;color:var(--brand-deep)}
+@media (max-width:620px){.nav a{display:none}.brand img{height:48px}}
+
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:14px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.track{display:flex;gap:14px;width:max-content;animation:slide 60s linear infinite}
+.band:hover .track{animation-play-state:paused}
+.track img{width:clamp(190px,52vw,260px);height:clamp(190px,52vw,260px);object-fit:cover;border-radius:12px;flex:none;display:block}
+@keyframes slide{to{transform:translateX(calc(-50% - 7px))}}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.band{overflow-x:auto;-webkit-mask-image:none;mask-image:none}}
+/* Hero */
+.hero{padding:40px 0 28px}
+.hero .wrap{display:block;text-align:center}
+.hero p.lead{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
+.eyebrow{display:inline-block;background:var(--blush);color:var(--brand-deep);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.01em;margin:16px 0 14px;color:var(--brand);text-wrap:balance}
+.hero p.lead{font-size:18px;color:var(--ink-soft);max-width:46ch;margin:0 auto 22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:700;font-size:15px;text-decoration:none;background:var(--brand);color:#fff;transition:background .15s}
+.btn:hover{background:var(--brand-deep)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--blush)}
+.btn[disabled],.btn[aria-disabled="true"]{background:#d9c9cc;color:#fff;cursor:not-allowed;pointer-events:none}
+
+
+/* Cinta de datos */
+.strip{border-block:1px solid var(--line);background:var(--paper)}
+.strip ul{list-style:none;margin:0 auto;padding:14px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;font-size:14px;color:var(--ink-soft)}
+.strip li{display:flex;align-items:center;gap:8px}
+.strip li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand)}
+
+/* Catalogo */
+.shop{padding:44px 0 20px}
+.shop h2,.how h2{font-family:var(--font-display);font-weight:700;font-size:clamp(28px,4vw,40px);margin:0 0 6px;color:var(--brand)}
+.shop .sub{margin:0 0 20px;color:var(--ink-soft)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.secnav .chip{text-decoration:none;color:var(--ink)}
+.secnav{justify-content:center;padding:18px 16px 4px;margin:0}
+.shop{scroll-margin-top:70px}
+.chip{border:1.5px solid var(--line);background:var(--paper);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media (max-width:860px){.grid{grid-template-columns:repeat(2,1fr);gap:14px}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.photo{position:relative;aspect-ratio:3/4;background:var(--blush)}
+.photo img{width:100%;height:100%;object-fit:cover}
+.slides{display:flex;width:100%;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.slides::-webkit-scrollbar{display:none}
+.slides img{flex:0 0 100%;scroll-snap-align:center}
+.dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(58,31,43,.25);transition:background .2s}
+.dots i.on{background:var(--brand)}
+.swipe{position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.9);color:var(--brand-deep);font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;pointer-events:none}
+.tag{position:absolute;top:10px;left:10px;white-space:nowrap;background:var(--brand);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.tag.ex{top:auto;left:auto;bottom:10px;right:10px;background:#fff;color:var(--ink-soft);border:1px dashed var(--ink-soft)}
+.soldout .photo img{filter:grayscale(1);opacity:.45}
+.soldout .photo::after{content:"Agotado";position:absolute;inset:0;display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:26px;color:var(--ink);letter-spacing:.02em}
+.body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-family:var(--font-display);font-weight:500;font-size:19px;line-height:1.2}
+.card h3 small{display:block;font-family:var(--font-body);font-weight:400;font-size:13px;color:var(--ink-soft);margin-top:2px}
+.desc{margin:0;font-size:14px;color:var(--ink-soft)}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.price strong{font-size:20px;color:var(--brand-deep)}
+.price s{color:var(--ink-soft);font-size:14px}
+.stock{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;margin-top:auto;padding-top:4px}
+.stock .label{display:flex;align-items:center;gap:6px}
+.stock .label.low{color:var(--clay)}
+.stock .label.none{color:var(--ink-soft)}
+.beads{display:flex;flex-wrap:wrap;gap:4px}
+.beads i{width:10px;height:10px;border-radius:50%;background:var(--brand)}
+.beads i.gone{background:transparent;border:1.5px solid var(--line)}
+.card .btn{width:100%;padding:11px 14px;font-size:14px}
+
+.care{padding:0 0 56px}
+.care-box{background:var(--blush);border-radius:18px;padding:22px 22px 18px}
+.care-box h2{margin:0 0 6px;font-family:var(--font-display);font-weight:700;color:var(--brand)}
+.care-box p{margin:0 0 10px;font-size:15px;color:var(--ink)}
+.care-box ul{margin:0;padding-left:20px;font-size:15px;line-height:1.6}
+/* Como comprar */
+.how{padding:36px 0 56px}
+.steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;font-size:15px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blush);color:var(--brand-deep);font-family:var(--font-display);font-weight:700;margin-bottom:10px}
+.steps b{display:block;font-family:var(--font-display);font-weight:500;font-size:18px;margin-bottom:4px}
+.note{margin-top:18px;font-size:14px;color:var(--ink-soft)}
+
+/* Pie */
+footer{background:var(--paper);border-top:1px solid var(--line);padding:28px 0 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer img{height:64px;width:auto}
+footer p{margin:0;color:var(--ink-soft);font-size:14px}
+footer a{color:var(--brand-deep);font-weight:700}
+
+/* Carrito */
+.shade{position:fixed;inset:0;background:rgba(58,31,43,.45);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+.shade.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--bg);z-index:50;transform:translateX(100%);transition:transform .25s ease;display:flex;flex-direction:column;box-shadow:-20px 0 40px -24px rgba(58,31,43,.5)}
+.drawer.on{transform:none}
+.drawer header{display:flex;align-items:center;justify-content:space-between;padding:16px 18px;border-bottom:1px solid var(--line)}
+.drawer header h2{margin:0;font-family:var(--font-display);font-weight:700;font-size:24px;color:var(--brand)}
+.x{border:0;background:var(--blush);width:38px;height:38px;border-radius:50%;font-size:20px;line-height:1}
+.items{flex:1;overflow-y:auto;padding:8px 18px}
+.empty{padding:40px 0;text-align:center;color:var(--ink-soft)}
+.item{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.item img{width:64px;height:64px;border-radius:10px;object-fit:cover;background:var(--blush)}
+.item h4{margin:0;font-family:var(--font-display);font-weight:500;font-size:16px;line-height:1.2}
+.item small{color:var(--ink-soft);font-size:12px}
+.qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;margin-top:6px;background:var(--paper)}
+.qty button{border:0;background:transparent;width:32px;height:32px;font-size:18px;border-radius:50%}
+.qty button:disabled{opacity:.3;cursor:not-allowed}
+.qty span{min-width:24px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+.line-total{font-weight:700;font-variant-numeric:tabular-nums;color:var(--brand-deep)}
+.checkout{padding:14px 18px 18px;border-top:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;gap:10px}
+.total{display:flex;justify-content:space-between;align-items:baseline;font-size:15px}
+.total strong{font-family:var(--font-display);font-size:26px;color:var(--brand-deep);font-variant-numeric:tabular-nums}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+.field input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:var(--bg)}
+.opts{display:flex;gap:8px}
+.opts label{flex:1;display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:9px 10px;font-size:14px;cursor:pointer;background:var(--bg)}
+.opts input{accent-color:var(--brand)}
+.opts label:has(input:checked){border-color:var(--brand);background:var(--blush)}
+.small{font-size:12px;color:var(--ink-soft);margin:0}
+.copy{background:transparent;border:0;color:var(--brand-deep);font-weight:700;font-size:13px;text-decoration:underline;text-underline-offset:3px;padding:4px}
+
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:calc(100% - 32px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body>
+
 <header class="top">
-  <a href="#inicio" class="brand"><img src="img/logo.png" alt="Sempiterno"></a>
-  <nav>
-    <a href="#coleccion">Colección</a>
-    <a href="#como-comprar">Cómo comprar</a>
-    <a id="ig-link" href="#" target="_blank" rel="noopener">Instagram</a>
-  </nav>
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Sempiterno, inicio"><img src="img/logo.png" alt="Sempiterno"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#secciones">Tienda</a>
+      <a href="#como-comprar">Cómo comprar</a>
+      <a href="#contacto">Contacto</a>
+      <button class="cart-btn" id="open-cart" aria-label="Abrir el carrito">Carrito <span class="n" id="cart-count">0</span></button>
+    </nav>
+  </div>
 </header>
 
 <main id="inicio">
   <section class="hero">
-    <img class="hero-logo" src="img/logo.png" alt="Sempiterno">
-    <p class="kicker">Colección Relanzamiento</p>
-    <h1>Piezas únicas hechas a mano</h1>
-    <p class="lema">Naturaleza que dura por siempre</p>
-    <p class="sub">Collares de mostacillas con pocas unidades de cada diseño. Cuando se terminan, se terminan.</p>
-    <a class="btn" href="#coleccion">Ver la colección</a>
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Colección de relanzamiento</span>
+        <h1>Volvemos a florecer</h1>
+        <p class="lead">Piezas únicas hechas a mano, con stock limitado. Cuando se terminan, se terminan.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#secciones">Ver lo que queda</a>
+          <a class="btn ghost" href="#como-comprar">Cómo comprar</a>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section id="coleccion" class="coleccion">
-    <h2>Colección</h2>
-    <div class="filtros" id="filtros" role="tablist" aria-label="Familias"></div>
-    <div class="grid" id="grid" aria-live="polite"></div>
-  </section>
+  <div class="band" aria-label="Algunos de nuestros collares"><div class="track" id="track"></div></div>
+  <div class="strip">
+    <ul class="wrap">
+      <li>Hecho a mano</li>
+      <li>Stock limitado</li>
+      <li>Transferencia o efectivo</li>
+      <li>Retiro o envío</li>
+    </ul>
+  </div>
 
-  <section id="como-comprar" class="como">
-    <h2>Cómo comprar</h2>
-    <ol>
-      <li><strong>Elegí</strong> el collar que te guste y tocá <em>Consultar por WhatsApp</em>.</li>
-      <li><strong>Te confirmo</strong> si está disponible y coordinamos.</li>
-      <li><strong>Pagás por transferencia</strong> directa y te lo envío o lo retirás por mi casa, en Mercedes.</li>
-    </ol>
-    <p class="nota">Envíos a todo el país · Retiro en Mercedes, Buenos Aires</p>
+  <nav class="filters secnav" id="secnav" aria-label="Secciones"></nav>
+  <div id="secciones"></div>
+
+  <section class="how" id="como-comprar">
+    <div class="wrap">
+      <h2>Cómo comprar</h2>
+      <ol class="steps">
+        <li><b>Elegí</b>Sumá tus favoritos al carrito. Vas a ver cuántas unidades quedan de cada uno.</li>
+        <li><b>Mandá el pedido</b>Con un toque se arma el mensaje y lo enviás por WhatsApp.</li>
+        <li><b>Pagá</b>Te confirmo la disponibilidad y te paso los datos. Podés pagar por transferencia, o en efectivo si lo retirás.</li>
+        <li><b>Retirá o recibí</b>Podés pasar a retirarlo o coordinamos el envío.</li>
+      </ol>
+      <p class="note">El stock se actualiza a mano después de cada venta, así que confirmo la disponibilidad antes de cerrar el pedido.</p>
+    </div>
+  </section>
+  <section class="care" id="cuidados">
+    <div class="wrap">
+      <div class="care-box">
+        <h2>Cuidados</h2>
+        <p>Mis collares están hechos a mano con tanza elástica. Cuanto más cuidado les des, más te van a durar.</p>
+        <ul>
+          <li>No tires ni estires el collar al ponértelo o sacártelo.</li>
+          <li>Sacátelo para dormir, hacer deporte y bañarte.</li>
+          <li>Evitá el agua, el perfume y las cremas sobre las mostacillas.</li>
+          <li>Guardalo estirado o enrollado suelto, sin nudos ni peso encima.</li>
+        </ul>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer>
-  <img src="img/logo.png" alt="" class="foot-logo">
-  <p>Sempiterno · Accesorios artesanales · <span id="ciudad"></span></p>
-  <p><a id="ig-foot" href="#" target="_blank" rel="noopener">@sempiterno.resina</a></p>
+<footer id="contacto">
+  <div class="wrap">
+    <img src="img/logo.png" alt="Sempiterno">
+    <div>
+      <p>Consultas por <a id="wa-foot" href="#" target="_blank" rel="noopener">WhatsApp</a> o en Instagram <a href="https://www.instagram.com/sempiterno.resina/" target="_blank" rel="noopener">@sempiterno.resina</a></p>
+      <p>© Sempiterno. Hecho con cariño, a mano · Mercedes, Buenos Aires.</p>
+    </div>
+  </div>
 </footer>
 
-<script src="js/main.js"></script>
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer" aria-label="Carrito" aria-hidden="true">
+  <header>
+    <h2>Tu pedido</h2>
+    <button class="x" id="close-cart" aria-label="Cerrar el carrito">×</button>
+  </header>
+  <div class="items" id="items"></div>
+  <div class="checkout" id="checkout">
+    <div class="total"><span>Total</span><strong id="total">$0</strong></div>
+    <div class="field">
+      <label for="nombre">Tu nombre</label>
+      <input type="text" id="nombre" placeholder="Para saber quién sos" autocomplete="name">
+    </div>
+    <div class="opts" role="radiogroup" aria-label="Entrega">
+      <label><input type="radio" name="entrega" value="Retiro" checked> Retiro</label>
+      <label><input type="radio" name="entrega" value="Envío"> Envío</label>
+    </div>
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+    <button class="copy" id="copy" type="button">Copiar el pedido</button>
+    <p class="small">Todavía no pagás nada. Te confirmo la disponibilidad y coordinamos el pago: transferencia, o efectivo al retirar.</p>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============================================================
+   COMO ACTUALIZAR LA TIENDA
+   - stock: cuantas unidades quedan hoy. Cuando vendas una, bajá el numero. En 0 aparece "Agotado".
+   - stockInicial: con cuantas arrancaste (se usa para dibujar los puntos).
+   - precio: precio normal. precioLanzamiento: si lo completas, se muestra tachado el normal.
+   - oculto: true  => el producto NO se muestra (por ejemplo, hasta tener su foto). Sacá esa linea para mostrarlo.
+   - WHATSAPP: numero con codigo de pais y sin signos ni espacios (ej. 5491100000000).
+   ============================================================ */
+const WHATSAPP = "";
+const INSTAGRAM = "sempiterno.resina";
+
+const C = "Collares";
+const PRODUCTOS_TODOS = [
+  /* ---- Collares de mostacillas (cortos): $7.000 ---- */
+  { id:"uva-lisa", nombre:"Collar Uva", detalle:"lisa", categoria:C,
+    desc:"Los colores de un racimo bajo el sol de verano", precio:7000, stock:2, stockInicial:2, foto:"img/uva-lisa.jpg" },
+  { id:"uva-florcitas", nombre:"Collar Uva", detalle:"con florcitas", categoria:C,
+    desc:"Los colores de un racimo bajo el sol de verano", precio:7000, stock:1, stockInicial:1, foto:"img/uva-florcitas.jpg" },
+  { id:"almendra", nombre:"Collar Almendra", categoria:C,
+    desc:"Los blancos suaves y los verdes tiernos de un almendro en flor", precio:7000, stock:1, stockInicial:1, foto:"img/almendra.jpg" },
+  { id:"oliva", nombre:"Collar Oliva", categoria:C,
+    desc:"Todos los verdes de un jardín después de la lluvia", precio:7000, stock:2, stockInicial:2, foto:"img/oliva.jpg" },
+  { id:"menta", nombre:"Collar Menta", categoria:C,
+    desc:"Frescura, simpleza y elegancia", precio:7000, stock:2, stockInicial:2, foto:"img/menta.jpg" },
+  { id:"bouquet", nombre:"Collar Bouquet", categoria:C,
+    desc:"La alegría de un bosque lleno de pequeñas flores", precio:7000, stock:1, stockInicial:1, foto:"img/bouquet.jpg" },
+  { id:"ambar", nombre:"Collar Ámbar", categoria:C,
+    desc:"El equilibrio de una combinación dulce y delicada", precio:7000, stock:1, stockInicial:1, foto:"img/ambar.jpg" },
+  { id:"fresia", nombre:"Collar Fresia", categoria:C,
+    desc:"Sutiles destellos de lila sobre la pureza del blanco", precio:7000, stock:1, stockInicial:1, foto:"img/fresia.jpg" },
+  { id:"bahia", nombre:"Collar Bahía", categoria:C,
+    desc:"La serenidad de las aguas claras entre pequeños detalles azules", precio:7000, stock:1, stockInicial:1, foto:"img/bahia.jpg" },
+  { id:"amatista-tres", nombre:"Collar Amatista", detalle:"tres piedras", categoria:C,
+    desc:"La belleza de las piedras naturales", precio:7000, stock:1, stockInicial:1, foto:"img/amatista-tres.jpg" },
+  { id:"amatista-racimo", nombre:"Collar Amatista", detalle:"racimo de piedras", categoria:C,
+    desc:"La belleza de las piedras naturales", precio:7000, stock:1, stockInicial:1, foto:"img/amatista-racimo.jpg" },
+  { id:"oceano", nombre:"Collar Océano", categoria:C,
+    desc:"Mitad espuma, mitad fondo del mar. Lo que se ve y lo que no.", precio:7000, stock:1, stockInicial:1, foto:"img/oceano.jpg" },
+  { id:"marea", nombre:"Collar Marea", categoria:C,
+    desc:"Lo que la marea fue dejando en la orilla. Nada combina, todo combina.", precio:7000, stock:1, stockInicial:1, foto:"img/marea.jpg" },
+  { id:"aurora", nombre:"Collar Aurora", categoria:C,
+    desc:"Naranja y lila trenzados, como el cielo cuando todavía no se decidió si es de día", precio:7000, stock:1, stockInicial:1, foto:"img/aurora.jpg" },
+  { id:"terra", nombre:"Collar Terra", categoria:C,
+    desc:"Con los pies en la tierra. Madera simple, para acompañar todo lo demás", precio:7000, stock:1, stockInicial:1, foto:"img/terra.jpg" },
+  { id:"mix", nombre:"Collar Mix", categoria:C,
+    desc:"Una cuenta de cada color. Ninguna se repite igual.", precio:7000, stock:12, stockInicial:12, foto:"img/mix.jpg" },
+
+  /* ---- Pendientes de foto (ocultos hasta cargar la imagen). Datos tomados de la versión anterior. ---- */
+  { oculto:true, id:"collar-cristal-rosa", nombre:"Collar cristal rosa y lila", categoria:C,
+    desc:"Cristales rosados y transparentes con detalles lilas y flor.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-negro-caracol", nombre:"Collar negro con caracol", categoria:C,
+    desc:"Mostacillas negras con un caracol de mar.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-celeste-blanco", nombre:"Collar celeste y blanco", categoria:C,
+    desc:"Mostacillas azules transparentes con tramos blancos.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-turquesa", nombre:"Collar turquesa", categoria:C,
+    desc:"Mostacillas turquesa con cuentitas verde agua.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-negro-liso", nombre:"Collar negro", categoria:C,
+    desc:"Mostacillas negras, simple y combinable.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-negro-fino", nombre:"Collar negro fino", categoria:C,
+    desc:"Mostacillas negras pequeñas, delicado.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-corazon-verde", nombre:"Collar cordón con corazón verde", categoria:C,
+    desc:"Cordón trenzado con un corazón de piedra en tonos verde agua y marrón.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-corazon-beige", nombre:"Collar cordón con corazón beige", categoria:C,
+    desc:"Cordón trenzado con un corazón de piedra veteada en tonos crema.", precio:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"collar-blanco", nombre:"Collar blanco", categoria:C,
+    desc:"Mostacillas blancas, simple y delicado.", precio:7000, stock:3, stockInicial:3 },
+
+  /* ---- Resina (cordón de gamuza negra) ---- */
+  { oculto:true, id:"dije-corazon-lila", nombre:"Collar corazón lila con brillos", categoria:"Collares de resina",
+    desc:"Corazón de resina lila con brillos. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, precioLanzamiento:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"dije-ovalo-rojo", nombre:"Collar óvalo con flor", categoria:"Collares de resina",
+    desc:"Óvalo de resina transparente con una flor. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, precioLanzamiento:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"dije-hoja", nombre:"Collar hoja con flor seca", categoria:"Collares de resina",
+    desc:"Hoja de resina transparente con una flor seca. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, precioLanzamiento:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"dije-redondo-rosa", nombre:"Collar redondo rosa con brillos", categoria:"Collares de resina",
+    desc:"Círculo de resina rosa con brillos. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, precioLanzamiento:7000, stock:1, stockInicial:1 },
+  { oculto:true, id:"dije-redondo-dorado", nombre:"Collar redondo con flor amarilla", categoria:"Collares de resina",
+    desc:"Dije redondo con marco dorado y una flor amarilla. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, precioLanzamiento:7000, stock:1, stockInicial:1 },
+
+  /* ---- Corbatines ---- */
+  { oculto:true, id:"corbatin-multicolor", nombre:"Corbatín multicolor", categoria:"Corbatines",
+    desc:"Largo, de mostacillas de colores con dos caracoles en las puntas. Se envuelve al cuello y se anuda.", precio:12000, precioLanzamiento:9000, stock:1, stockInicial:1 },
+  { oculto:true, id:"corbatin-azul-corazones", nombre:"Corbatín azul con corazones", categoria:"Corbatines",
+    desc:"Largo, de mostacillas azul grisáceo con dos corazones azules en las puntas.", precio:12000, precioLanzamiento:9000, stock:1, stockInicial:1 },
+  { oculto:true, id:"corbatin-azul-bolitas", nombre:"Corbatín azul con bolitas", categoria:"Corbatines",
+    desc:"Largo, de mostacillas azul grisáceo con bolitas azules de flores en las puntas.", precio:12000, precioLanzamiento:9000, stock:1, stockInicial:1 },
+  { oculto:true, id:"corbatin-verde", nombre:"Corbatín verde menta", categoria:"Corbatines",
+    desc:"Largo, de cuentas facetadas verde menta con piedras en las puntas.", precio:12000, precioLanzamiento:9000, stock:1, stockInicial:1 },
+
+  /* ---- Pulseras y anillos ---- */
+  { oculto:true, id:"pulsera-azul-blanca", nombre:"Pulsera azul y blanca", categoria:"Pulseras",
+    desc:"Mostacillas blancas y celestes con dos piedras celestes y cierre.", precio:7000, precioLanzamiento:5000, stock:1, stockInicial:1 },
+  { oculto:true, id:"anillo-arcoiris", nombre:"Anillo multicolor", categoria:"Anillos",
+    desc:"Mostacillas de colores, elástico y ajustable.", precio:4000, precioLanzamiento:3000, stock:1, stockInicial:1 },
+  { oculto:true, id:"anillo-verde-negro", nombre:"Anillo verde con negro", categoria:"Anillos",
+    desc:"Cuentas facetadas verde menta con una mostacilla negra.", precio:4000, precioLanzamiento:3000, stock:1, stockInicial:1 },
+  { oculto:true, id:"anillo-verde-cristal", nombre:"Anillo verde con cristal", categoria:"Anillos",
+    desc:"Cuentas facetadas verde menta con detalle transparente.", precio:4000, precioLanzamiento:3000, stock:1, stockInicial:1 },
+  { oculto:true, id:"anillo-verde-rosa", nombre:"Anillo verde con rosa", categoria:"Anillos",
+    desc:"Cuentas facetadas verde menta con una mostacilla rosa.", precio:4000, precioLanzamiento:3000, stock:2, stockInicial:2 },
+  { oculto:true, id:"anillo-verde", nombre:"Anillo verde menta", categoria:"Anillos",
+    desc:"Cuentas facetadas verde menta, elástico y ajustable.", precio:4000, precioLanzamiento:3000, stock:4, stockInicial:4 }
+];
+const PRODUCTOS = PRODUCTOS_TODOS.filter(p => !p.oculto);
+/* ============================================================ */
+
+const waLink = text => WHATSAPP
+  ? `https://wa.me/${WHATSAPP}${text ? "?text=" + encodeURIComponent(text) : ""}`
+  : `https://ig.me/m/${INSTAGRAM}`;
+$footWA();
+function $footWA(){ const a = document.getElementById("wa-foot"); if (a) a.href = waLink(""); }
+
+/* Franja de portada: fotos que se deslizan solas (ids de productos) */
+(function(){
+  const ids = ["bouquet","uva-florcitas","ambar","fresia","oceano","menta","aurora","amatista-tres","marea","bahia","oliva","mix"];
+  const fotos = ids.map(id => PRODUCTOS.find(p => p.id === id)).filter(Boolean).map(p => p.foto);
+  const tag = s => `<img src="${s}" alt="" loading="lazy">`;
+  document.getElementById("track").innerHTML = fotos.map(tag).join("") + fotos.map(tag).join("");
+})();
+const $ = s => document.querySelector(s);
+const money = n => "$" + Math.round(n).toLocaleString("es-AR");
+const unit = p => p.precioLanzamiento ?? p.precio;
+
+/* Imagen de relleno para los productos que todavia no tienen foto */
+function placeholder(p){
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#F6E1E4"/><text x="200" y="352" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#9E3354" fill-opacity=".7">Foto próximamente</text></svg>`;
+  return "data:image/svg+xml;utf8," + encodeURIComponent(svg);
+}
+const fotoDe = p => p.foto || placeholder(p);
+
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem("sempiterno-cart") || "{}"); } catch(e){ cart = {}; }
+/* limpiar lo que ya no existe o supera el stock actual */
+for (const id of Object.keys(cart)) {
+  const p = PRODUCTOS.find(x => x.id === id);
+  if (!p || p.stock <= 0) delete cart[id]; else cart[id] = Math.min(cart[id], p.stock);
+}
+const save = () => { try { localStorage.setItem("sempiterno-cart", JSON.stringify(cart)); } catch(e){} };
+
+const SECCIONES = [
+  { id:"collares", cat:"Collares", titulo:"Collares de mostacillas", sub:"Cada punto rosa es una unidad disponible." },
+  { id:"resina", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos a mano con resina y flores. Últimas unidades." },
+  { id:"corbatines", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Largos, se envuelven al cuello y se anudan como quieras." },
+  { id:"pulseras", cat:"Pulseras", titulo:"Pulseras de mostacillas", sub:"Con cierre." },
+  { id:"anillos", cat:"Anillos", titulo:"Anillos de mostacillas", sub:"Elásticos, se adaptan al dedo." }
+];
+function renderSecciones(){
+  const vis = SECCIONES.filter(s => PRODUCTOS.some(p => p.categoria === s.cat));
+  $("#secnav").innerHTML = vis.map(s => `<a class="chip" href="#${s.id}">${s.titulo}</a>`).join("");
+  $("#secciones").innerHTML = vis.map(s => `<section class="shop" id="${s.id}"><div class="wrap">
+    <h2>${s.titulo}</h2><p class="sub">${s.sub}</p>
+    <div class="grid">${PRODUCTOS.filter(p => p.categoria === s.cat).map(cardHTML).join("")}</div></div></section>`).join("");
+}
+
+function stockHTML(p){
+  let label, cls = "";
+  if (p.stock <= 0) { label = "Agotado"; cls = "none"; }
+  else if (p.stock === 1) { label = "¡Última unidad!"; cls = "low"; }
+  else if (p.stock <= 2) { label = `¡Últimas ${p.stock}!`; cls = "low"; }
+  else label = `Quedan ${p.stock}`;
+  let beads = "";
+  if (p.stockInicial && p.stockInicial <= 12) {
+    beads = `<div class="beads" aria-hidden="true">` +
+      Array.from({length:p.stockInicial}, (_, i) => `<i class="${i < p.stock ? "" : "gone"}"></i>`).join("") + `</div>`;
+  }
+  return `<div class="stock"><span class="label ${cls}">${label}</span>${beads}</div>`;
+}
+
+function fotosHTML(p){
+  const f = p.fotos && p.fotos.length ? p.fotos : [fotoDe(p)];
+  if (f.length < 2) return `<img src="${f[0]}" alt="${p.nombre}" loading="lazy">`;
+  return `<div class="slides">${f.map((s,i) => `<img src="${s}" alt="${p.nombre} (${i+1} de ${f.length})" loading="lazy">`).join("")}</div>
+    <div class="dots" aria-hidden="true">${f.map((_,i) => `<i class="${i===0?"on":""}"></i>`).join("")}</div>
+    <span class="swipe" aria-hidden="true">Deslizá →</span>`;
+}
+function cardHTML(p){
+  const agotado = p.stock <= 0;
+  const enCarrito = cart[p.id] || 0;
+  const sinMas = enCarrito >= p.stock;
+  const precio = p.precioLanzamiento
+    ? `<strong>${money(p.precioLanzamiento)}</strong><s>${money(p.precio)}</s>`
+    : `<strong>${money(p.precio)}</strong>`;
+  return `<article class="card ${agotado ? "soldout" : ""}">
+    <div class="photo">
+      ${fotosHTML(p)}
+      ${p.precioLanzamiento && !agotado ? `<span class="tag">Lanzamiento</span>` : ""}
+    </div>
+    <div class="body">
+      <h3>${p.nombre}${p.detalle ? `<small>${p.detalle}</small>` : ""}</h3>
+      <p class="desc">${p.desc || ""}</p>
+      <div class="price">${precio}</div>
+      ${stockHTML(p)}
+      <button class="btn" data-add="${p.id}" ${agotado || sinMas ? "disabled" : ""}>${agotado ? "Agotado" : sinMas ? "Ya tenés todas" : "Agregar"}</button>
+    </div>
+  </article>`;
+}
+function renderGrid(){ renderSecciones(); }
+
+function totalItems(){ return Object.values(cart).reduce((a,b) => a + b, 0); }
+function totalPrecio(){ return Object.entries(cart).reduce((s,[id,q]) => s + unit(PRODUCTOS.find(p => p.id === id)) * q, 0); }
+
+function pedidoTexto(){
+  const lineas = Object.entries(cart).map(([id,q]) => {
+    const p = PRODUCTOS.find(x => x.id === id);
+    return `• ${q} × ${p.nombre}${p.detalle ? " (" + p.detalle + ")" : ""} (${money(unit(p) * q)})`;
+  });
+  const nombre = $("#nombre").value.trim();
+  const entrega = document.querySelector("input[name=entrega]:checked").value;
+  return [
+    "¡Hola Sempiterno! Quiero hacer este pedido:",
+    "", ...lineas, "",
+    `Total: ${money(totalPrecio())}`,
+    `Entrega: ${entrega}`,
+    nombre ? `Nombre: ${nombre}` : "",
+    "", "¿Me confirmás que está disponible y cómo hago el pago? ¡Gracias!"
+  ].filter((l, i, a) => l !== "" || a[i-1] !== "").join("\n");
+}
+
+function renderCart(){
+  const ids = Object.keys(cart);
+  $("#cart-count").textContent = totalItems();
+  const vacio = ids.length === 0;
+  $("#checkout").style.display = vacio ? "none" : "flex";
+  $("#items").innerHTML = vacio
+    ? `<div class="empty">Tu carrito está vacío.<br>Elegí algo de la tienda.</div>`
+    : ids.map(id => {
+        const p = PRODUCTOS.find(x => x.id === id), q = cart[id];
+        const f = (p.fotos && p.fotos[0]) || fotoDe(p);
+        return `<div class="item">
+          <img src="${f}" alt="">
+          <div>
+            <h4>${p.nombre}${p.detalle ? " · " + p.detalle : ""}</h4>
+            <small>${money(unit(p))} c/u · quedan ${p.stock}</small><br>
+            <div class="qty">
+              <button data-dec="${id}" aria-label="Quitar uno">−</button>
+              <span>${q}</span>
+              <button data-inc="${id}" aria-label="Sumar uno" ${q >= p.stock ? "disabled" : ""}>+</button>
+            </div>
+          </div>
+          <div class="line-total">${money(unit(p) * q)}</div>
+        </div>`;
+      }).join("");
+  $("#total").textContent = money(totalPrecio());
+  refreshLink();
+}
+
+function refreshLink(){
+  if (!Object.keys(cart).length) return;
+  $("#wa").href = waLink(pedidoTexto());
+}
+
+function update(){ save(); renderGrid(); renderCart(); }
+
+let toastT;
+function toast(msg){
+  const t = $("#toast"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 1800);
+}
+
+function openCart(){ $("#drawer").classList.add("on"); $("#shade").classList.add("on"); $("#drawer").setAttribute("aria-hidden","false"); $("#close-cart").focus(); }
+function closeCart(){ $("#drawer").classList.remove("on"); $("#shade").classList.remove("on"); $("#drawer").setAttribute("aria-hidden","true"); }
+
+document.addEventListener("click", e => {
+  const add = e.target.closest("[data-add]");
+  if (add) {
+    const p = PRODUCTOS.find(x => x.id === add.dataset.add);
+    if ((cart[p.id] || 0) < p.stock) { cart[p.id] = (cart[p.id] || 0) + 1; update(); toast(`Sumaste: ${p.nombre}`); }
+    return;
+  }
+  const inc = e.target.closest("[data-inc]");
+  if (inc) { const p = PRODUCTOS.find(x => x.id === inc.dataset.inc); if (cart[p.id] < p.stock) cart[p.id]++; update(); return; }
+  const dec = e.target.closest("[data-dec]");
+  if (dec) { const id = dec.dataset.dec; cart[id]--; if (cart[id] <= 0) delete cart[id]; update(); return; }
+});
+$("#open-cart").addEventListener("click", openCart);
+$("#close-cart").addEventListener("click", closeCart);
+$("#shade").addEventListener("click", closeCart);
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeCart(); });
+$("#nombre").addEventListener("input", refreshLink);
+document.querySelectorAll("input[name=entrega]").forEach(r => r.addEventListener("change", refreshLink));
+$("#copy").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(pedidoTexto()); toast("Pedido copiado"); }
+  catch(e){ toast("No se pudo copiar. Usá el botón de WhatsApp."); }
+});
+
+document.addEventListener("scroll", e => {
+  const s = e.target; if (!s.classList || !s.classList.contains("slides")) return;
+  const i = Math.round(s.scrollLeft / s.clientWidth);
+  const ph = s.parentElement;
+  ph.querySelectorAll(".dots i").forEach((d,k) => d.classList.toggle("on", k === i));
+  const sw = ph.querySelector(".swipe"); if (sw) sw.style.display = s.scrollLeft > 10 ? "none" : "";
+}, true);
+renderGrid(); renderCart();
+</script>
 </body>
 </html>
