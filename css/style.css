@@ -1,0 +1,47 @@
+:root{--rosa:#D4476B;--rosa-osc:#b8365a;--crema:#FAEEF2;--fondo:#fff8fa;--tinta:#683444;--gris:#9a7a85}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2{font-family:'Young Serif',serif;font-weight:400;color:var(--rosa)}
+.top{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;padding:10px 20px;background:rgba(255,248,250,.92);backdrop-filter:blur(8px);border-bottom:1px solid #f1d9e0}
+.brand img{height:42px;display:block}
+.top nav{display:flex;gap:18px;font-size:15px}
+.top nav a{text-decoration:none}
+.top nav a:hover{color:var(--rosa)}
+.hero{text-align:center;padding:56px 20px 64px;background:var(--crema)}
+.hero-logo{width:min(260px,60vw);margin-bottom:24px}
+.kicker{letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:var(--rosa);font-weight:600}
+.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.1;margin:10px auto 14px;max-width:16ch}
+.lema{font-family:'Parisienne',cursive;font-size:28px;color:var(--rosa)}
+.sub{max-width:44ch;margin:10px auto 26px;color:var(--tinta)}
+.btn{display:inline-block;background:var(--rosa);color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:600;transition:background .2s,transform .2s}
+.btn:hover{background:var(--rosa-osc);transform:translateY(-1px)}
+section{padding:56px 20px;max-width:1120px;margin:0 auto}
+.hero{max-width:none}
+h2{font-size:34px;text-align:center;margin-bottom:22px}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:30px}
+.filtros button{font:inherit;background:#fff;border:1.5px solid var(--rosa);color:var(--rosa);padding:7px 18px;border-radius:999px;cursor:pointer;transition:.2s}
+.filtros button.on,.filtros button:hover{background:var(--rosa);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 22px rgba(212,71,107,.10);display:flex;flex-direction:column}
+.card .foto{position:relative;aspect-ratio:3/4;background:var(--crema)}
+.card img{width:100%;height:100%;object-fit:cover;display:block}
+.badge{position:absolute;top:12px;left:12px;background:var(--crema);color:var(--rosa);font-size:13px;font-weight:600;padding:4px 12px;border-radius:999px}
+.card.agotado img{filter:grayscale(.85) opacity(.6)}
+.card.agotado .badge{background:var(--tinta);color:#fff}
+.info{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.info h3{font-family:'Parisienne',cursive;font-weight:400;font-size:32px;line-height:1.1;color:var(--rosa)}
+.info h3 small{display:block;font-family:"DM Sans",sans-serif;font-size:13px;color:var(--gris);letter-spacing:.02em;margin-top:2px}
+.frase{font-size:15px;color:var(--tinta);flex:1}
+.precio{font-weight:600;font-size:18px}
+.stock{font-size:13px;color:var(--gris)}
+.card .btn{margin-top:8px;text-align:center;padding:10px 16px;font-size:15px}
+.card.agotado .btn{background:#d9c5cb;pointer-events:none}
+.como{background:var(--crema);max-width:none}
+.como>*{max-width:640px;margin-left:auto;margin-right:auto}
+.como ol{padding-left:22px;display:flex;flex-direction:column;gap:12px}
+.nota{margin-top:20px;text-align:center;color:var(--rosa);font-weight:600}
+footer{text-align:center;padding:36px 20px 44px;font-size:14px;color:var(--gris)}
+.foot-logo{height:48px;margin-bottom:8px}
+@media(max-width:560px){.top nav{gap:12px;font-size:14px}.grid{grid-template-columns:repeat(2,1fr);gap:14px}.info{padding:12px}.info h3{font-size:26px}.frase{font-size:13px}}

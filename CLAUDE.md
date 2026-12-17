@@ -66,3 +66,13 @@ Textos aprobados (verdes, listos): Uva "Los colores de un racimo bajo el sol de 
 Otros textos aprobados: Océano "Mitad espuma, mitad fondo del mar. Lo que se ve y lo que no." · Oliva "Todos los verdes de un jardín después de la lluvia." · Marea "Lo que la marea fue dejando en la orilla. Nada combina, todo combina." · Mix "Una cuenta de cada color. Ninguna se repite igual." En revisión: Terra, Fresia, Nácar, Aurora.
 
 Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, collar de mostacillas, hecho a mano.
+
+
+## Web (sesión 2026-12-17)
+- Ahora la **web se arma en este repo** (la otra conversación ya no es la vía). Sitio estático en la raíz: `index.html`, `css/style.css`, `js/main.js`, `products.json`, `img/`.
+- Hosting: GitHub Pages (Settings > Pages > rama a publicar, carpeta raíz). Objetivo: lanzar este fin de semana o la semana próxima.
+- `products.json` manda: por producto `precio` (número o null) y `stock` (número o null; 0 = agotado, 1 = "Última unidad", null = no se muestra cantidad). `config.whatsapp` (formato 549...) está vacío: mientras esté vacío, el botón manda al DM de Instagram.
+- Productos cargados (16): Uva lisa y con florcitas, Almendra, Oliva, Menta, Bouquet, Ámbar, Fresia, Bahía, Amatista (tres piedras / racimo), Océano, Marea, Aurora, Terra, Mix. Faltan: azul petróleo y azul marmolado (sin nombre), rojo, craquelado, resinas (corazón, redondo, flor prensada), corbatines, pulseras, anillos.
+- Nombres y frases nuevos: Bouquet "La alegría de un bosque lleno de pequeñas flores" · Ámbar "El equilibrio de una combinación dulce y delicada" · Fresia "Sutiles destellos de lila sobre la pureza del blanco" · Bahía (antes Nácar) "La serenidad de las aguas claras entre pequeños detalles azules" · Amatista "La belleza de las piedras naturales".
+- Carrusel Blancos (Bouquet, Ámbar, Fresia, Bahía, Amatista doble) listo para subir. Próximo en Instagram: azules, cálidos, resina, corbatines.
+- Destacadas planeadas: Mostacillas, Resina, Pulseras, Anillos, Cómo comprar, Ustedes (portadas generadas).
