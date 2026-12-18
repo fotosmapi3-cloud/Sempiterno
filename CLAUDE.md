@@ -83,3 +83,9 @@ Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, c
 - Nuevos nombres y frases: Cielo "Inmensidad, calma y libertad" · Aqua "Azul y verde en perfecta armonía" · Bruma "La armonía de los contrastes" · Océano "Mitad espuma, mitad fondo del mar" · Marea "Lo que fue quedando en la orilla".
 - Instagram: carruseles Blancos (Bouquet, Ámbar, Fresia, Bahía, Amatista doble) y Azules (Océano, Cielo, Marea, Aqua, Bruma) listos. Falta: cálidos (Aurora, Terra, Mix y los sin nombre: rojo, craquelado), resina, corbatines. Portadas de destacadas entregadas (Mostacillas, Resina, Pulseras, Anillos, Cómo comprar, Ustedes). Aqua necesita foto original mejor (la actual está muy suavizada).
 - Regla de texto: no repetir palabras ni conceptos entre carteles/ descripciones ya subidos.
+
+## Actualización 2026-12-18 (tarde)
+- Cantidades reales cargadas: Uva lisa 2, Uva florcitas 1, Almendra 1, Oliva 2, Menta 2, Bouquet 2, Ámbar 1, Fresia 1, Bahía 1, Amatista (cada versión) 1, Océano 1, Marea 1, Bruma 1, Aurora 1, Terra 1, Mix 10. **Cielo vendido (agotado).**
+- **Aqua oculto** (`oculto:true`) hasta tener mejor foto original.
+- WhatsApp ya cargado en `index.html`. Versión de una sola pieza (fotos embebidas) entregada como artifact privado para que ella la vea.
+- Sigue pendiente: precios de resina/corbatines/pulseras/anillos, fotos de los ocultos, nombres de los collares sin nombre.
