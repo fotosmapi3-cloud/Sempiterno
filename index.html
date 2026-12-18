@@ -177,9 +177,57 @@ footer a{color:var(--brand-deep);font-weight:700}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:calc(100% - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Decoración botánica y marina */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.deco{position:absolute;pointer-events:none;z-index:0;overflow:visible}
+.deco.d1{width:150px;top:-14px;left:-30px;transform:rotate(-12deg);opacity:.9}
+.deco.d2{width:120px;top:30px;right:-20px;transform:rotate(14deg)}
+.deco.d3{width:84px;bottom:30px;left:6%;transform:rotate(8deg)}
+.deco.d4{width:70px;bottom:44px;right:9%;}
+.deco.d5{width:92px;top:12px;right:22%;transform:rotate(-8deg)}
+.deco.d6{width:56px;top:56px;left:21%;}
+.deco.d7{width:60px;bottom:90px;left:2%;}
+@media (max-width:700px){.deco.d1{width:100px;left:-34px}.deco.d2{width:84px;right:-24px}.deco.d3,.deco.d4,.deco.d5,.deco.d6,.deco.d7{display:none}}
+.sep{display:block;width:min(420px,80%);height:20px;margin:0 auto 4px;color:var(--brand)}
+.shop h2{display:flex;align-items:center;gap:10px}
+.shop h2 .fl{width:34px;height:34px;flex:none}
+.ola{display:block;width:100%;height:26px;color:#BFD9D6;margin:0}
+.strip li::before{display:none}
+.strip li svg{width:18px;height:18px;flex:none}
+.how,.care{position:relative}
+.how .deco{width:90px;right:2%;top:20px;transform:rotate(10deg);opacity:.9}
+footer{position:relative;overflow:hidden}
+footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.85}
+@media (prefers-reduced-motion:no-preference){.deco.d2,.deco.d5{animation:flota 7s ease-in-out infinite}@keyframes flota{50%{translate:0 -8px}}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="flor" viewBox="0 0 100 100"><g transform="translate(50 50)">
+<g fill="#EFB4C8"><path d="M0 0C-20-6-30-30-12-40 4-44 6-16 0 0Z"/><path d="M0 0C20-6 30-30 12-40-4-44-6-16 0 0Z" transform="rotate(144)"/><path d="M0 0C20-6 30-30 12-40-4-44-6-16 0 0Z" transform="rotate(72)"/></g>
+<g fill="none" stroke="#B5B050" stroke-width="2" stroke-linecap="round"><path d="M0 0C-26 2-40-18-26-30-12-40 2-16 0 0Z" transform="rotate(216)"/><path d="M0 0C-26 2-40-18-26-30-12-40 2-16 0 0Z" transform="rotate(288)"/></g></g></symbol>
+<symbol id="flor2" viewBox="0 0 100 100"><g transform="translate(50 50)">
+<g fill="#B5B050"><path d="M0 0C-20-6-30-30-12-40 4-44 6-16 0 0Z" transform="rotate(36)"/><path d="M0 0C-20-6-30-30-12-40 4-44 6-16 0 0Z" transform="rotate(180)"/><path d="M0 0C-20-6-30-30-12-40 4-44 6-16 0 0Z" transform="rotate(252)"/></g>
+<g fill="none" stroke="#E27BA3" stroke-width="2.4" stroke-linecap="round"><path d="M0 0C-26 2-40-18-26-30-12-40 2-16 0 0Z" transform="rotate(108)"/><path d="M0 0C-26 2-40-18-26-30-12-40 2-16 0 0Z" transform="rotate(324)"/></g></g></symbol>
+<symbol id="marg" viewBox="0 0 100 100"><g transform="translate(50 50)" fill="#fff" stroke="#F1D3DA" stroke-width="1.5">
+<ellipse cx="0" cy="-27" rx="9" ry="19"/><ellipse cx="0" cy="-27" rx="9" ry="19" transform="rotate(45)"/><ellipse cx="0" cy="-27" rx="9" ry="19" transform="rotate(90)"/><ellipse cx="0" cy="-27" rx="9" ry="19" transform="rotate(135)"/><ellipse cx="0" cy="-27" rx="9" ry="19" transform="rotate(180)"/><ellipse cx="0" cy="-27" rx="9" ry="19" transform="rotate(225)"/><ellipse cx="0" cy="-27" rx="9" ry="19" transform="rotate(270)"/><ellipse cx="0" cy="-27" rx="9" ry="19" transform="rotate(315)"/>
+<circle r="10" fill="#F2C14E" stroke="none"/></g></symbol>
+<symbol id="flor5" viewBox="0 0 100 100"><g transform="translate(50 50)" fill="#E9879F">
+<circle cx="0" cy="-20" r="15"/><circle cx="0" cy="-20" r="15" transform="rotate(72)"/><circle cx="0" cy="-20" r="15" transform="rotate(144)"/><circle cx="0" cy="-20" r="15" transform="rotate(216)"/><circle cx="0" cy="-20" r="15" transform="rotate(288)"/><circle r="8" fill="#F5C86A"/></g></symbol>
+<symbol id="mariposa" viewBox="0 0 100 80"><g stroke="#D9A24E" stroke-width="1.6" stroke-linejoin="round">
+<path d="M50 38C38 6 8 4 8 24c0 14 20 18 42 14Z" fill="#F7DCE3"/><path d="M50 42C34 44 16 54 24 68c8 12 22-6 26-26Z" fill="#F3C8D4"/>
+<path d="M50 38C62 6 92 4 92 24c0 14-20 18-42 14Z" fill="#F7DCE3"/><path d="M50 42C66 44 84 54 76 68c-8 12-22-6-26-26Z" fill="#F3C8D4"/></g>
+<path d="M50 28v26" stroke="#8B5A3C" stroke-width="3" stroke-linecap="round"/><path d="M50 28c-3-8-8-10-10-11M50 28c3-8 8-10 10-11" fill="none" stroke="#8B5A3C" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="caracola" viewBox="0 0 100 100"><path d="M18 62C10 34 38 14 62 22c20 7 24 34 8 48-14 12-36 10-44-4Z" fill="#F7D9C8" stroke="#D99A7B" stroke-width="2"/>
+<path d="M30 58c-4-16 12-28 28-22 12 5 12 22 2 28" fill="none" stroke="#D99A7B" stroke-width="2" stroke-linecap="round"/><path d="M42 54c0-8 10-10 14-4" fill="none" stroke="#D99A7B" stroke-width="2" stroke-linecap="round"/>
+<path d="M30 70L22 88M44 76L40 92M58 76L62 92M70 68L80 84" stroke="#D99A7B" stroke-width="2" stroke-linecap="round"/></symbol>
+<symbol id="estrella" viewBox="0 0 100 100"><path d="M50 8l11 27 29 2-22 19 7 29-25-15-25 15 7-29L10 37l29-2Z" fill="#F7C9B6" stroke="#E39A82" stroke-width="2.5" stroke-linejoin="round"/><g fill="#E39A82"><circle cx="50" cy="44" r="2.4"/><circle cx="50" cy="60" r="2.4"/><circle cx="38" cy="52" r="2.4"/><circle cx="62" cy="52" r="2.4"/></g></symbol>
+<symbol id="ramita" viewBox="0 0 100 100"><path d="M20 94C30 60 50 36 84 10" fill="none" stroke="#B5B050" stroke-width="2.4" stroke-linecap="round"/>
+<g fill="#C9C673" stroke="#B5B050" stroke-width="1.5"><path d="M32 70c-12-2-16-12-14-18 10 0 16 8 14 18Z"/><path d="M42 54c-12 0-18-8-18-16 10-2 18 4 18 16Z"/><path d="M56 40c-4-12 2-20 10-22 4 10-2 18-10 22Z"/><path d="M68 26c-2-10 4-16 12-16 0 10-4 14-12 16Z"/><path d="M38 66c10-4 20 0 22 8-10 4-18 0-22-8Z"/></g></symbol>
+<symbol id="ondas" viewBox="0 0 400 20"><path d="M0 10q16-12 33 0t33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></symbol>
+</defs></svg>
 
 <header class="top">
   <div class="wrap">
@@ -195,6 +243,7 @@ footer a{color:var(--brand-deep);font-weight:700}
 
 <main id="inicio">
   <section class="hero">
+    <svg class="deco d1" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg><svg class="deco d2" viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg><svg class="deco d3" viewBox="0 0 100 100" aria-hidden="true"><use href="#estrella"/></svg><svg class="deco d4" viewBox="0 0 100 100" aria-hidden="true"><use href="#caracola"/></svg><svg class="deco d5" viewBox="0 0 100 100" aria-hidden="true"><use href="#marg"/></svg><svg class="deco d6" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor5"/></svg><svg class="deco d7" viewBox="0 0 100 100" aria-hidden="true"><use href="#ramita"/></svg>
     <div class="wrap">
       <div>
         <span class="eyebrow">Colección de relanzamiento</span>
@@ -209,12 +258,13 @@ footer a{color:var(--brand-deep);font-weight:700}
   </section>
 
   <div class="band" aria-label="Algunos de nuestros collares"><div class="track" id="track"></div></div>
+  <svg class="ola" viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true"><use href="#ondas"/></svg>
   <div class="strip">
     <ul class="wrap">
-      <li>Hecho a mano</li>
-      <li>Stock limitado</li>
-      <li>Transferencia o efectivo</li>
-      <li>Retiro o envío</li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor5"/></svg>Hecho a mano</li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#estrella"/></svg>Stock limitado</li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>Transferencia o efectivo</li>
+      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#caracola"/></svg>Retiro o envío</li>
     </ul>
   </div>
 
@@ -222,6 +272,7 @@ footer a{color:var(--brand-deep);font-weight:700}
   <div id="secciones"></div>
 
   <section class="how" id="como-comprar">
+    <svg class="deco d8" viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg>
     <div class="wrap">
       <h2>Cómo comprar</h2>
       <ol class="steps">
@@ -250,6 +301,7 @@ footer a{color:var(--brand-deep);font-weight:700}
 </main>
 
 <footer id="contacto">
+  <svg class="deco d9" viewBox="0 0 100 100" aria-hidden="true"><use href="#ramita"/></svg>
   <div class="wrap">
     <img src="img/logo.png" alt="Sempiterno">
     <div>
@@ -445,7 +497,7 @@ function renderSecciones(){
   const vis = SECCIONES.filter(s => PRODUCTOS.some(p => p.categoria === s.cat));
   $("#secnav").innerHTML = vis.map(s => `<a class="chip" href="#${s.id}">${s.titulo}</a>`).join("");
   $("#secciones").innerHTML = vis.map(s => `<section class="shop" id="${s.id}"><div class="wrap">
-    <h2>${s.titulo}</h2><p class="sub">${s.sub}</p>
+    <h2><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#${["flor","flor2","marg","flor5"][vis.indexOf(s)%4]}"/></svg><span>${s.titulo}</span></h2><p class="sub">${s.sub}</p>
     <div class="grid">${PRODUCTOS.filter(p => p.categoria === s.cat).map(cardHTML).join("")}</div></div></section>`).join("");
 }
 
