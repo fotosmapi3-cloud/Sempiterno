@@ -352,9 +352,9 @@ const INSTAGRAM = "sempiterno.resina";
 const C = "Collares";
 const PRODUCTOS_TODOS = [
   /* ---- Collares de mostacillas (cortos): $7.000 ---- */
-  { id:"uva-lisa", nombre:"Collar Uva", detalle:"lisa", categoria:C,
+  { id:"uva-lisa", nombre:"Collar Uva lisa", categoria:C,
     desc:"Los colores de un racimo bajo el sol de verano", precio:7000, stock:2, stockInicial:2, foto:"img/uva-lisa.jpg" },
-  { id:"uva-florcitas", nombre:"Collar Uva", detalle:"con florcitas", categoria:C,
+  { id:"uva-florcitas", nombre:"Collar Uva con florcitas", categoria:C,
     desc:"Los colores de un racimo bajo el sol de verano", precio:7000, stock:1, stockInicial:1, foto:"img/uva-florcitas.jpg" },
   { id:"almendra", nombre:"Collar Almendra", categoria:C,
     desc:"Los blancos suaves y los verdes tiernos de un almendro en flor", precio:7000, stock:1, stockInicial:1, foto:"img/almendra.jpg" },
@@ -370,9 +370,9 @@ const PRODUCTOS_TODOS = [
     desc:"Sutiles destellos de lila sobre la pureza del blanco", precio:7000, stock:1, stockInicial:1, foto:"img/fresia.jpg" },
   { id:"bahia", nombre:"Collar Bahía", categoria:C,
     desc:"La serenidad de las aguas claras entre pequeños detalles azules", precio:7000, stock:1, stockInicial:1, foto:"img/bahia.jpg" },
-  { id:"amatista-tres", nombre:"Collar Amatista", detalle:"tres piedras", categoria:C,
+  { id:"amatista-tres", nombre:"Collar Amatista tres piedras", categoria:C,
     desc:"La belleza de las piedras naturales", precio:7000, stock:1, stockInicial:1, foto:"img/amatista-tres.jpg" },
-  { id:"amatista-racimo", nombre:"Collar Amatista", detalle:"racimo de piedras", categoria:C,
+  { id:"amatista-racimo", nombre:"Collar Amatista racimo", categoria:C,
     desc:"La belleza de las piedras naturales", precio:7000, stock:1, stockInicial:1, foto:"img/amatista-racimo.jpg" },
   { id:"oceano", nombre:"Collar Océano", categoria:C,
     desc:"Mitad espuma, mitad fondo del mar.", precio:7000, stock:1, stockInicial:1, foto:"img/oceano.jpg" },
@@ -510,7 +510,7 @@ function renderSecciones(){
 function stockHTML(p){
   let label, cls = "";
   if (p.stock <= 0) { label = "Agotado"; cls = "none"; }
-  else if (p.stock === 1) { label = "¡Última unidad!"; cls = "low"; }
+  else if (p.stock === 1) { label = "¡Única unidad!"; cls = "low"; }
   else if (p.stock <= 2) { label = `¡Últimas ${p.stock}!`; cls = "low"; }
   else label = `Quedan ${p.stock}`;
   let beads = "";
