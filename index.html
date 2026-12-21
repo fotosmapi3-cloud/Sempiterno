@@ -494,7 +494,7 @@ const save = () => { try { localStorage.setItem("sempiterno-cart", JSON.stringif
 
 const SECCIONES = [
   { id:"collares", cat:"Collares", titulo:"Collares de mostacillas", sub:"Cada punto rosa es una unidad disponible." },
-  { id:"resina", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos a mano con resina y flores. Últimas unidades." },
+  { id:"resina", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos a mano con resina y flores, con cordón de gamuza negra incluido. Últimas unidades." },
   { id:"corbatines", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Largos, se envuelven al cuello y se anudan como quieras." },
   { id:"pulseras", cat:"Pulseras", titulo:"Pulseras de mostacillas", sub:"Con cierre." },
   { id:"anillos", cat:"Anillos", titulo:"Anillos de mostacillas", sub:"Elásticos, se adaptan al dedo." }
@@ -542,7 +542,6 @@ function cardHTML(p){
     </div>
     <div class="body">
       <h3>${p.nombre}${p.detalle ? `<small>${p.detalle}</small>` : ""}</h3>
-      <p class="desc">${p.desc || ""}</p>
       <div class="price">${precio}</div>
       ${stockHTML(p)}
       <button class="btn" data-add="${p.id}" ${agotado || sinMas ? "disabled" : ""}>${agotado ? "Agotado" : sinMas ? "Ya tenés todas" : "Agregar"}</button>
