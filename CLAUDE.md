@@ -89,3 +89,10 @@ Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, c
 - **Aqua oculto** (`oculto:true`) hasta tener mejor foto original.
 - WhatsApp ya cargado en `index.html`. Versión de una sola pieza (fotos embebidas) entregada como artifact privado para que ella la vea.
 - Sigue pendiente: precios de resina/corbatines/pulseras/anillos, fotos de los ocultos, nombres de los collares sin nombre.
+
+## Actualización 2026-12-21
+- Nuevos collares: **Granada** (rojo de dos hilos con separaciones plateadas, "Un toque de intensidad y carácter", 1 u.) y **Dalia** (cristal rosado con florcita lila, "Flores teñidas por la luz del verano", 1 u.). Mix: "Un abanico infinito de colores". Aurora: "Naranja y lila trenzados como un día recién empezando" (foto nueva, aclarada).
+- Carrusel de feed "los coloridos": Mix, Aurora, Granada, Dalia (placas en el mismo encuadre que los verdes: debajo de los labios, collar ~2/3 del ancho).
+- Precios confirmados: resinas $10.000 (cordón de gamuza incluido, 1 u. de cada una); corbatines $12.000 (1 u. de cada uno), sin precio de lanzamiento.
+- Corbatines: visible multicolor y azul con corazones. Faltan fotos: el de caracoles (si es otro distinto al multicolor), el de mostacillas como Menta y el azul con dos bolitas.
+- Historias con cartelito de precio $7.000 hechas para los verdes. Lanzamiento de la web previsto para el 22/12: se publica en GitHub Pages desde la rama `claude/serene-cannon-x5o32k` (Settings > Pages).
