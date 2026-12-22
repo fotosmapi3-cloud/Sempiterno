@@ -446,8 +446,14 @@ const PRODUCTOS_TODOS = [
     desc:"Largo, de cuentas facetadas verde menta con piedras en las puntas.", precio:12000, stock:1, stockInicial:1 },
 
   /* ---- Pulseras y anillos ---- */
-  { oculto:true, id:"pulsera-azul-blanca", nombre:"Pulsera azul y blanca", categoria:"Pulseras",
-    desc:"Mostacillas blancas y celestes con dos piedras celestes y cierre.", precio:7000, precioLanzamiento:5000, stock:1, stockInicial:1 },
+  { id:"pulsera-azul-blanca", nombre:"Pulsera azul y blanca", categoria:"Pulseras", nota:"Mostacillas blancas y celestes",
+    desc:"Mostacillas blancas y celestes entrelazadas, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/pulsera-azul-blanca.jpg", fotos:["img/pulsera-azul-blanca.jpg","img/pulsera-azul-blanca2.jpg"] },
+  { id:"pulsera-celeste", nombre:"Pulsera celeste", categoria:"Pulseras", nota:"Cuentas celestes y cristales",
+    desc:"Cuentas celestes con detalles transparentes, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/pulsera-celeste.jpg", fotos:["img/pulsera-celeste.jpg","img/pulsera-celeste2.jpg"] },
+  { id:"tobillera-negra", nombre:"Tobillera negra con caracol", categoria:"Tobilleras", nota:"Mostacillas negras y un caracol",
+    desc:"Mostacillas negras con un caracol colgante, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/tobillera-negra.jpg" },
+  { id:"anillo-rojo", nombre:"Anillo rojo", categoria:"Anillos", nota:"Piedra roja engarzada en plateado",
+    desc:"Piedra roja veteada con base plateada.", precio:7000, stock:1, stockInicial:1, foto:"img/anillo-rojo.jpg", fotos:["img/anillo-rojo.jpg","img/anillo-rojo2.jpg"] },
   { oculto:true, id:"anillo-arcoiris", nombre:"Anillo multicolor", categoria:"Anillos",
     desc:"Mostacillas de colores, elástico y ajustable.", precio:4000, precioLanzamiento:3000, stock:1, stockInicial:1 },
   { oculto:true, id:"anillo-verde-negro", nombre:"Anillo verde con negro", categoria:"Anillos",
@@ -499,8 +505,9 @@ const SECCIONES = [
   { id:"collares", cat:"Collares", titulo:"Collares de mostacillas", sub:"Cada punto rosa es una unidad disponible." },
   { id:"resina", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos a mano con resina y flores, con cordón de gamuza negra incluido. Últimas unidades." },
   { id:"corbatines", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Largos, se envuelven al cuello y se anudan como quieras." },
-  { id:"pulseras", cat:"Pulseras", titulo:"Pulseras de mostacillas", sub:"Con cierre." },
-  { id:"anillos", cat:"Anillos", titulo:"Anillos de mostacillas", sub:"Elásticos, se adaptan al dedo." }
+  { id:"pulseras", cat:"Pulseras", titulo:"Pulseras", sub:"Elásticas, se adaptan a la muñeca." },
+  { id:"tobilleras", cat:"Tobilleras", titulo:"Tobilleras", sub:"Elásticas, para el verano." },
+  { id:"anillos", cat:"Anillos", titulo:"Anillos", sub:"Ajustables, se adaptan al dedo." }
 ];
 function renderSecciones(){
   const vis = SECCIONES.filter(s => PRODUCTOS.some(p => p.categoria === s.cat));
