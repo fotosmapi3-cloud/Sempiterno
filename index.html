@@ -436,11 +436,11 @@ const PRODUCTOS_TODOS = [
     desc:"Dije cuadrado de resina transparente con marco plateado y una flor crema. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-cuadrado.jpg" },
 
   /* ---- Corbatines ---- */
-  { id:"corbatin-multicolor", nombre:"Corbatín multicolor", categoria:"Corbatines",
-    desc:"Largo, de mostacillas de colores con dos caracoles en las puntas. Se envuelve al cuello y se anuda.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-multicolor.jpg" },
-  { id:"corbatin-azul-corazones", nombre:"Corbatín azul con corazones", categoria:"Corbatines",
+  { id:"corbatin-azul-corazones", nombre:"Corbatín cuore", categoria:"Corbatines", nota:"Terminado con corazones de acrílico azul violáceo",
     desc:"Largo, de mostacillas azul grisáceo con dos corazones azules en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-corazones.jpg" },
-  { id:"corbatin-azul-bolitas", nombre:"Corbatín azul con cuentas", categoria:"Corbatines",
+  { id:"corbatin-multicolor", nombre:"Corbatín caracola", categoria:"Corbatines", nota:"Terminado con dos caracoles",
+    desc:"Largo, de mostacillas de colores con dos caracoles en las puntas. Se envuelve al cuello y se anuda.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-multicolor.jpg" },
+  { id:"corbatin-azul-bolitas", nombre:"Corbatín mosaico", categoria:"Corbatines", nota:"Terminado con cuentas decoradas",
     desc:"Largo, de mostacillas azul grisáceo con dos bolitas decoradas en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-bolitas.jpg" },
   { oculto:true, id:"corbatin-verde", nombre:"Corbatín verde menta", categoria:"Corbatines",
     desc:"Largo, de cuentas facetadas verde menta con piedras en las puntas.", precio:12000, stock:1, stockInicial:1 },
@@ -545,6 +545,7 @@ function cardHTML(p){
     </div>
     <div class="body">
       <h3>${p.nombre}${p.detalle ? `<small>${p.detalle}</small>` : ""}</h3>
+      ${p.nota ? `<p class="desc">${p.nota}</p>` : ""}
       <div class="price">${precio}</div>
       ${stockHTML(p)}
       <button class="btn" data-add="${p.id}" ${agotado || sinMas ? "disabled" : ""}>${agotado ? "Agotado" : sinMas ? "Ya tenés todas" : "Agregar"}</button>
