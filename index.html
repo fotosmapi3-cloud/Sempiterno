@@ -125,7 +125,11 @@ h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px
 
 .care{padding:0 0 56px}
 .care-box{background:var(--blush);border-radius:18px;padding:22px 22px 18px}
-.care-box h2{margin:0 0 6px;font-family:var(--font-display);font-weight:700;color:var(--brand)}
+.care-box h2{margin:0 0 10px;font-family:var(--font-display);font-weight:700;color:var(--brand);display:flex;align-items:center;justify-content:center;gap:12px;text-align:center}
+.care-box h2::before,.care-box h2::after{content:"";flex:1;max-width:140px;height:2px;background:linear-gradient(90deg,transparent,var(--brand));border-radius:2px}
+.care-box h2::after{transform:scaleX(-1)}
+.care-box h2 .fl{width:30px;height:30px;flex:none}
+.care-box .care-intro{text-align:center}
 .care-box p{margin:0 0 10px;font-size:15px;color:var(--ink)}
 .care-box ul{margin:0;padding-left:20px;font-size:15px;line-height:1.6}
 /* Como comprar */
@@ -279,9 +283,9 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
       <h2>Cómo comprar</h2>
       <ol class="steps">
         <li><b>Elegí</b>Sumá tus favoritos al carrito. Vas a ver cuántas unidades quedan de cada uno.</li>
-        <li><b>Mandá el pedido</b>Con un toque se arma el mensaje y lo enviás por WhatsApp.</li>
-        <li><b>Pagá</b>Te confirmo la disponibilidad y te paso los datos. Podés pagar por transferencia, o en efectivo si lo retirás.</li>
-        <li><b>Retirá o recibí</b>Podés pasar a retirarlo o coordinamos el envío.</li>
+        <li><b>Mandá el pedido</b>Se abre WhatsApp con tu pedido ya escrito. Solo tenés que enviarlo.</li>
+        <li><b>Pagá</b>Podés abonar por transferencia o en efectivo.</li>
+        <li><b>Retirá o recibí</b>Coordinamos para que puedas retirarlo o recibirlo por envío.</li>
       </ol>
       <p class="note">El stock se actualiza a mano después de cada venta, así que confirmo la disponibilidad antes de cerrar el pedido.</p>
     </div>
@@ -289,8 +293,8 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
   <section class="care" id="cuidados">
     <div class="wrap">
       <div class="care-box">
-        <h2>Cuidados</h2>
-        <p>Mis collares están hechos a mano con tanza elástica. Cuanto más cuidado les des, más te van a durar.</p>
+        <h2><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>Cuidados<svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg></h2>
+        <p class="care-intro">Los collares están hechos a mano con tanza elástica. Cuanto más cuidado y amor les des, más durabilidad van a tener.</p>
         <ul>
           <li>No tires ni estires el collar al ponértelo o sacártelo.</li>
           <li>Sacátelo para dormir, hacer deporte y bañarte.</li>
@@ -303,7 +307,6 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
 </main>
 
 <footer id="contacto">
-  <svg class="deco d9" viewBox="0 0 100 100" aria-hidden="true"><use href="#ramita"/></svg>
   <div class="wrap">
     <img src="img/logo.png" alt="Sempiterno">
     <div>
@@ -375,17 +378,17 @@ const PRODUCTOS_TODOS = [
   { id:"amatista-racimo", nombre:"Collar Amatista racimo", categoria:C,
     desc:"La belleza de las piedras naturales", precio:7000, stock:1, stockInicial:1, foto:"img/amatista-racimo.jpg" },
   { id:"oceano", nombre:"Collar Océano", categoria:C,
-    desc:"Mitad espuma, mitad fondo del mar.", precio:7000, stock:1, stockInicial:1, foto:"img/oceano.jpg" },
+    desc:"Mitad espuma, mitad fondo del mar.", precio:8500, stock:1, stockInicial:1, foto:"img/oceano.jpg" },
   { id:"marea", nombre:"Collar Marea", categoria:C,
-    desc:"Lo que fue quedando en la orilla.", precio:7000, stock:1, stockInicial:1, foto:"img/marea.jpg" },
+    desc:"Lo que fue quedando en la orilla.", precio:8500, stock:1, stockInicial:1, foto:"img/marea.jpg" },
   { id:"cielo", nombre:"Collar Cielo", categoria:C,
-    desc:"Inmensidad, calma y libertad", precio:7000, stock:1, stockInicial:1, foto:"img/cielo.jpg" },
+    desc:"Inmensidad, calma y libertad", precio:8500, stock:1, stockInicial:1, foto:"img/cielo.jpg" },
   { oculto:true, id:"aqua", nombre:"Collar Aqua", categoria:C,
     desc:"Azul y verde en perfecta armonía", precio:7000, stock:1, stockInicial:1, foto:"img/aqua.jpg" },
   { id:"bruma", nombre:"Collar Bruma", categoria:C,
     desc:"La armonía de los contrastes", precio:7000, stock:1, stockInicial:1, foto:"img/bruma.jpg" },
   { id:"aurora", nombre:"Collar Aurora", categoria:C,
-    desc:"Naranja y lila trenzados como un día recién empezando", precio:7000, stock:1, stockInicial:1, foto:"img/aurora.jpg" },
+    desc:"Naranja y lila trenzados como un día recién empezando", precio:8500, stock:1, stockInicial:1, foto:"img/aurora.jpg" },
   { id:"terra", nombre:"Collar Terra", categoria:C,
     desc:"Con los pies en la tierra. Madera simple, para acompañar todo lo demás", precio:7000, stock:1, stockInicial:1, foto:"img/terra.jpg" },
   { id:"granada", nombre:"Collar Granada", categoria:C,
@@ -437,8 +440,8 @@ const PRODUCTOS_TODOS = [
     desc:"Largo, de mostacillas de colores con dos caracoles en las puntas. Se envuelve al cuello y se anuda.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-multicolor.jpg" },
   { id:"corbatin-azul-corazones", nombre:"Corbatín azul con corazones", categoria:"Corbatines",
     desc:"Largo, de mostacillas azul grisáceo con dos corazones azules en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-corazones.jpg" },
-  { oculto:true, id:"corbatin-azul-bolitas", nombre:"Corbatín azul con bolitas", categoria:"Corbatines",
-    desc:"Largo, de mostacillas azul grisáceo con bolitas azules de flores en las puntas.", precio:12000, stock:1, stockInicial:1 },
+  { id:"corbatin-azul-bolitas", nombre:"Corbatín azul con bolitas", categoria:"Corbatines",
+    desc:"Largo, de mostacillas azul grisáceo con dos bolitas decoradas en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-bolitas.jpg" },
   { oculto:true, id:"corbatin-verde", nombre:"Corbatín verde menta", categoria:"Corbatines",
     desc:"Largo, de cuentas facetadas verde menta con piedras en las puntas.", precio:12000, stock:1, stockInicial:1 },
 
