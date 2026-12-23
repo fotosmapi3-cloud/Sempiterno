@@ -42,7 +42,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 
 /* Header */
 .top{position:sticky;top:0;z-index:20;background:rgba(251,243,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:10px 0}
+.cart-wrap{justify-self:end}
+.brand{justify-self:start}
 .brand img{height:56px;width:auto}
 .nav{display:flex;align-items:center;gap:22px}
 .nav a{text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-deep)}
@@ -84,15 +86,16 @@ h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px
 /* Catalogo */
 .shop{padding:44px 0 20px}
 .shop h2,.how h2{font-family:var(--font-display);font-weight:700;font-size:clamp(28px,4vw,40px);margin:0 0 6px;color:var(--brand)}
-.shop .sub{margin:0 0 20px;color:var(--ink-soft)}
+.shop .sub{margin:0 0 20px;color:var(--ink-soft);text-align:center}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .secnav .chip{text-decoration:none;color:var(--ink)}
 .secnav{justify-content:center;padding:18px 16px 4px;margin:0}
 .shop{scroll-margin-top:70px}
 .chip{border:1.5px solid var(--line);background:var(--paper);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500}
 .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-@media (max-width:860px){.grid{grid-template-columns:repeat(2,1fr);gap:14px}}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.grid .card{width:calc((100% - 44px)/3)}
+@media (max-width:860px){.grid{gap:14px}.grid .card{width:calc((100% - 14px)/2)}}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
 .photo{position:relative;aspect-ratio:3/4;background:var(--blush)}
 .photo img{width:100%;height:100%;object-fit:cover}
@@ -143,7 +146,7 @@ h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px
 
 /* Pie */
 footer{background:var(--paper);border-top:1px solid var(--line);padding:28px 0 40px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:center;text-align:center}
 footer img{height:64px;width:auto}
 footer p{margin:0;color:var(--ink-soft);font-size:14px}
 footer a{color:var(--brand-deep);font-weight:700}
@@ -196,7 +199,9 @@ footer a{color:var(--brand-deep);font-weight:700}
 .deco.d7{width:52px;bottom:70px;left:1%;}
 @media (max-width:700px){.deco.d1{width:76px;left:-26px;top:-14px}.deco.d2{width:66px;right:-18px;top:-6px}.deco.d3,.deco.d4,.deco.d5,.deco.d6,.deco.d7{display:none}}
 .sep{display:block;width:min(420px,80%);height:20px;margin:0 auto 4px;color:var(--brand)}
-.shop h2{display:flex;align-items:center;gap:10px}
+.shop h2{display:flex;align-items:center;justify-content:center;text-align:center;gap:10px}
+.how h2,.how .note,.steps li{text-align:center}
+.steps li::before{margin-inline:auto}
 .shop h2 .fl{width:34px;height:34px;flex:none}
 .ola{display:block;width:100%;height:26px;color:#EBB5C4;margin:0}
 .strip li::before{display:none}
@@ -242,19 +247,19 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
       <a href="#secciones">Tienda</a>
       <a href="#como-comprar">Cómo comprar</a>
       <a href="#contacto">Contacto</a>
-      <button class="cart-btn" id="open-cart" aria-label="Abrir el carrito">Carrito <span class="n" id="cart-count">0</span></button>
     </nav>
+    <div class="cart-wrap"><button class="cart-btn" id="open-cart" aria-label="Abrir el carrito">Carrito <span class="n" id="cart-count">0</span></button></div>
   </div>
 </header>
 
 <main id="inicio">
   <section class="hero">
-    <svg class="deco d1" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg><svg class="deco d2" viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg><svg class="deco d3" viewBox="0 0 100 100" aria-hidden="true"><use href="#estrella"/></svg><svg class="deco d4" viewBox="0 0 100 100" aria-hidden="true"><use href="#caracola"/></svg><svg class="deco d5" viewBox="0 0 100 100" aria-hidden="true"><use href="#marg"/></svg><svg class="deco d6" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor5"/></svg><svg class="deco d7" viewBox="0 0 100 100" aria-hidden="true"><use href="#ramita"/></svg>
+    <svg class="deco d1" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg><svg class="deco d2" viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg><svg class="deco d3" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor2"/></svg><svg class="deco d4" viewBox="0 0 100 100" aria-hidden="true"><use href="#caracola"/></svg><svg class="deco d5" viewBox="0 0 100 100" aria-hidden="true"><use href="#marg"/></svg><svg class="deco d6" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor5"/></svg><svg class="deco d7" viewBox="0 0 100 100" aria-hidden="true"><use href="#ramita"/></svg>
     <div class="wrap">
       <div>
         <span class="eyebrow">Colección de relanzamiento</span>
         <h1>Volvemos a florecer</h1>
-        <p class="lead">Piezas únicas hechas a mano, con stock limitado.</p>
+        <p class="lead">Piezas únicas hechas a mano.</p>
         <div class="hero-actions">
           <a class="btn" href="#secciones">Ver lo que queda</a>
           <a class="btn ghost" href="#como-comprar">Cómo comprar</a>
@@ -268,7 +273,6 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
   <div class="strip">
     <ul class="wrap">
       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor5"/></svg>Hecho a mano</li>
-      <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#estrella"/></svg>Stock limitado</li>
       <li><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#hoja"/></svg>Transferencia o efectivo</li>
       <li><svg viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg>Retiro o envío</li>
     </ul>
@@ -287,7 +291,7 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
         <li><b>Pagá</b>Podés abonar por transferencia o en efectivo.</li>
         <li><b>Retirá o recibí</b>Coordinamos para que puedas retirarlo o recibirlo por envío.</li>
       </ol>
-      <p class="note">El stock se actualiza a mano después de cada venta, así que confirmo la disponibilidad antes de cerrar el pedido.</p>
+      <p class="note">El stock se actualiza manualmente después de cada venta. La disponibilidad de los productos puede variar.</p>
     </div>
   </section>
   <section class="care" id="cuidados">
@@ -296,10 +300,10 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
         <h2><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>Cuidados<svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg></h2>
         <p class="care-intro">Los collares están hechos a mano con tanza elástica.<br>Cuanto más cuidado y amor les des, más durabilidad van a tener.</p>
         <ul>
-          <li>No tires ni estires el collar al ponértelo o sacártelo.</li>
-          <li>Sacátelo para dormir, hacer deporte y bañarte.</li>
-          <li>Evitá el agua, el perfume y las cremas sobre las mostacillas.</li>
-          <li>Guardalo estirado o enrollado suelto, sin nudos ni peso encima.</li>
+          <li>No estirar el collar al ponerlo o sacarlo.</li>
+          <li>Evitar usarlo para dormir, hacer deporte y bañarse.</li>
+          <li>Evitar el agua, el perfume y las cremas sobre las mostacillas.</li>
+          <li>Guardarlo estirado o enrollado suelto, sin nudos ni peso encima.</li>
         </ul>
       </div>
     </div>
@@ -308,10 +312,9 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
 
 <footer id="contacto">
   <div class="wrap">
-    <img src="img/logo.png" alt="Sempiterno">
     <div>
       <p>Consultas por <a id="wa-foot" href="#" target="_blank" rel="noopener">WhatsApp</a> o en Instagram <a href="https://www.instagram.com/sempiterno.resina/" target="_blank" rel="noopener">@sempiterno.resina</a></p>
-      <p>© Sempiterno. Hecho con cariño, a mano · Mercedes, Buenos Aires.</p>
+      <p>Mercedes, Buenos Aires</p>
     </div>
   </div>
 </footer>
@@ -355,7 +358,7 @@ const INSTAGRAM = "sempiterno.resina";
 const C = "Collares";
 const PRODUCTOS_TODOS = [
   /* ---- Collares de mostacillas (cortos): $7.000 ---- */
-  { id:"uva-lisa", nombre:"Collar Uva lisa", categoria:C,
+  { id:"uva-lisa", nombre:"Collar Uva", categoria:C,
     desc:"Los colores de un racimo bajo el sol de verano", precio:7000, stock:2, stockInicial:2, foto:"img/uva-lisa.jpg" },
   { id:"uva-florcitas", nombre:"Collar Uva con florcitas", categoria:C,
     desc:"Los colores de un racimo bajo el sol de verano", precio:7000, stock:1, stockInicial:1, foto:"img/uva-florcitas.jpg" },
@@ -392,7 +395,7 @@ const PRODUCTOS_TODOS = [
   { id:"terra", nombre:"Collar Terra", categoria:C,
     desc:"Con los pies en la tierra. Madera simple, para acompañar todo lo demás", precio:7000, stock:1, stockInicial:1, foto:"img/terra.jpg" },
   { id:"granada", nombre:"Collar Granada", categoria:C,
-    desc:"Un toque de intensidad y carácter", precio:7000, stock:1, stockInicial:1, foto:"img/granada.jpg" },
+    desc:"Un toque de intensidad y carácter", precio:7000, stock:0, stockInicial:1, foto:"img/granada.jpg" },
   { id:"dalia", nombre:"Collar Dalia", categoria:C,
     desc:"Flores teñidas por la luz del verano", precio:7000, stock:1, stockInicial:1, foto:"img/dalia.jpg" },
   { id:"mix", nombre:"Collar Mix", categoria:C,
@@ -419,40 +422,38 @@ const PRODUCTOS_TODOS = [
     desc:"Mostacillas blancas, simple y delicado.", precio:7000, stock:3, stockInicial:3 },
 
   /* ---- Resina (cordón de gamuza negra) ---- */
-  { id:"dije-corazon-lila", nombre:"Collar corazón lila con brillos", categoria:"Collares de resina",
+  { id:"dije-corazon-lila", nombre:"Collar Corazón con brillos", categoria:"Collares de resina",
     desc:"Corazón de resina lila con brillos. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-corazon.jpg" },
-  { id:"dije-ovalo-rojo", nombre:"Collar óvalo con flor prensada", categoria:"Collares de resina",
+  { id:"dije-ovalo-rojo", nombre:"Collar Corona de Cristo", categoria:"Collares de resina",
     desc:"Óvalo de resina transparente con una flor prensada. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-ovalo.jpg" },
-  { id:"dije-hoja", nombre:"Collar hoja con flor seca", categoria:"Collares de resina",
+  { id:"dije-hoja", nombre:"Collar Hoja", categoria:"Collares de resina",
     desc:"Hoja de resina transparente con una flor seca. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-hoja.jpg" },
-  { id:"dije-redondo-rosa", nombre:"Collar redondo rosa con brillos", categoria:"Collares de resina",
+  { id:"dije-redondo-rosa", nombre:"Collar Redondo con brillos", categoria:"Collares de resina",
     desc:"Círculo de resina rosa con brillos. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-redondo.jpg" },
-  { id:"dije-redondo-dorado", nombre:"Collar redondo con flor amarilla", categoria:"Collares de resina",
+  { id:"dije-redondo-dorado", nombre:"Collar Corona de novia, bisel dorado", categoria:"Collares de resina",
     desc:"Dije redondo con marco dorado y una flor amarilla. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-dorado.jpg" },
 
-  { id:"dije-redondo-flor", nombre:"Collar redondo con flor crema", categoria:"Collares de resina",
+  { id:"dije-redondo-flor", nombre:"Collar Corona de novia, bisel plateado", categoria:"Collares de resina",
     desc:"Dije redondo de resina transparente con una flor crema. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-redondo-flor.jpg" },
-  { id:"dije-cuadrado-flor", nombre:"Collar cuadrado con flor crema", categoria:"Collares de resina",
-    desc:"Dije cuadrado de resina transparente con marco plateado y una flor crema. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-cuadrado.jpg" },
 
   /* ---- Corbatines ---- */
-  { id:"corbatin-azul-corazones", nombre:"Corbatín cuore", categoria:"Corbatines", nota:"Terminado con corazones de acrílico azul violáceo",
+  { id:"corbatin-azul-corazones", nombre:"Corbatín Cuore", categoria:"Corbatines", nota:"Terminado con corazones de acrílico azul violáceo",
     desc:"Largo, de mostacillas azul grisáceo con dos corazones azules en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-corazones.jpg" },
-  { id:"corbatin-multicolor", nombre:"Corbatín caracola", categoria:"Corbatines", nota:"Terminado con dos caracoles",
+  { id:"corbatin-multicolor", nombre:"Corbatín Caracola", categoria:"Corbatines", nota:"Terminado con dos caracoles",
     desc:"Largo, de mostacillas de colores con dos caracoles en las puntas. Se envuelve al cuello y se anuda.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-multicolor.jpg" },
-  { id:"corbatin-azul-bolitas", nombre:"Corbatín mosaico", categoria:"Corbatines", nota:"Terminado con cuentas decoradas",
+  { id:"corbatin-azul-bolitas", nombre:"Corbatín Mosaico", categoria:"Corbatines", nota:"Terminado con cuentas decoradas",
     desc:"Largo, de mostacillas azul grisáceo con dos bolitas decoradas en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-bolitas.jpg" },
   { oculto:true, id:"corbatin-verde", nombre:"Corbatín verde menta", categoria:"Corbatines",
     desc:"Largo, de cuentas facetadas verde menta con piedras en las puntas.", precio:12000, stock:1, stockInicial:1 },
 
   /* ---- Pulseras y anillos ---- */
-  { id:"pulsera-azul-blanca", nombre:"Pulsera tramada", categoria:"Pulseras", nota:"Mostacillas blancas y celestes",
+  { id:"pulsera-azul-blanca", nombre:"Pulsera Tramada", categoria:"Pulseras",
     desc:"Mostacillas blancas y celestes entrelazadas, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/pulsera-azul-blanca2.jpg", fotos:["img/pulsera-azul-blanca2.jpg","img/pulsera-azul-blanca.jpg"] },
-  { id:"pulsera-celeste", nombre:"Pulsera cielo", categoria:"Pulseras", nota:"Cuentas celestes y cristales",
+  { id:"pulsera-celeste", nombre:"Pulsera Cielo", categoria:"Pulseras",
     desc:"Cuentas celestes con detalles transparentes, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/pulsera-celeste.jpg", fotos:["img/pulsera-celeste.jpg","img/pulsera-celeste2.jpg"] },
-  { id:"tobillera-negra", nombre:"Tobillera caracol", categoria:"Tobilleras", nota:"Mostacillas negras y un caracol",
+  { id:"tobillera-negra", nombre:"Tobillera Caracol", categoria:"Tobilleras", nota:"Mostacillas negras y un caracol",
     desc:"Mostacillas negras con un caracol colgante, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/tobillera-negra.jpg" },
-  { id:"anillo-rojo", nombre:"Anillo granate", categoria:"Anillos", nota:"Piedra roja engarzada en plateado",
+  { id:"anillo-rojo", nombre:"Anillo Granate", categoria:"Anillos", nota:"Piedra roja engarzada en plateado",
     desc:"Piedra roja veteada con base plateada.", precio:7000, stock:1, stockInicial:1, foto:"img/anillo-rojo.jpg", fotos:["img/anillo-rojo.jpg","img/anillo-rojo2.jpg"] },
   { oculto:true, id:"anillo-arcoiris", nombre:"Anillo multicolor", categoria:"Anillos",
     desc:"Mostacillas de colores, elástico y ajustable.", precio:4000, precioLanzamiento:3000, stock:1, stockInicial:1 },
@@ -502,12 +503,12 @@ for (const id of Object.keys(cart)) {
 const save = () => { try { localStorage.setItem("sempiterno-cart", JSON.stringify(cart)); } catch(e){} };
 
 const SECCIONES = [
-  { id:"collares", cat:"Collares", titulo:"Collares de mostacillas", sub:"Cada punto rosa es una unidad disponible." },
-  { id:"resina", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos a mano con resina y flores, con cordón de gamuza negra incluido. Últimas unidades." },
-  { id:"corbatines", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Largos, se envuelven al cuello y se anudan como quieras." },
+  { id:"collares", cat:"Collares", titulo:"Collares de mostacillas", sub:"Una colección de colores y combinaciones únicas." },
+  { id:"resina", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos con resina y flores, con cordón de gamuza negra incluido." },
+  { id:"corbatines", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Versátiles y originales, para usarlos como más te guste." },
   { id:"pulseras", cat:"Pulseras", titulo:"Pulseras", sub:"Elásticas, se adaptan a la muñeca." },
-  { id:"tobilleras", cat:"Tobilleras", titulo:"Tobilleras", sub:"Elásticas, para el verano." },
-  { id:"anillos", cat:"Anillos", titulo:"Anillos", sub:"Ajustables, se adaptan al dedo." }
+  { id:"tobilleras", cat:"Tobilleras", titulo:"Tobilleras", sub:"Cancheras y prácticas." },
+  { id:"anillos", cat:"Anillos", titulo:"Anillos", sub:"Un toque especial para tus manos." }
 ];
 function renderSecciones(){
   const vis = SECCIONES.filter(s => PRODUCTOS.some(p => p.categoria === s.cat));
@@ -521,8 +522,7 @@ function stockHTML(p){
   let label, cls = "";
   if (p.stock <= 0) { label = "Agotado"; cls = "none"; }
   else if (p.stock === 1) { label = "¡Única unidad!"; cls = "low"; }
-  else if (p.stock <= 2) { label = `¡Últimas ${p.stock}!`; cls = "low"; }
-  else label = `Quedan ${p.stock}`;
+  else label = `${p.stock} unidades`;
   let beads = "";
   if (p.stockInicial && p.stockInicial <= 12) {
     beads = `<div class="beads" aria-hidden="true">` +
