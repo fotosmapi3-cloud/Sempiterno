@@ -103,3 +103,9 @@ Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, c
 - Corbatines: **cuore** (corazones de acrílico azul violáceo), **caracola** (multicolor), **mosaico** (cuentas decoradas). Pulseras: **tramada** (azul y blanca), **cielo** (celeste). Tobillera **caracol**. Anillo **granate**. Nueva sección Tobilleras. Cada una 1 u. (a confirmar).
 - Cantidades: Bouquet 1, Mix 8, Cielo 1 (disponible). Cuidados y Cómo comprar reescritos a su gusto.
 - Pendiente: fotos/cantidades/precio de anillos de mostacillas (se perdieron, volver a pedir), foto del corbatín menta, mejor foto de Aqua, texto del anuncio de lanzamiento, historias de los coloridos, bajar stock a mano cuando venda.
+
+## Actualización 2026-12-23 (revisión de diseño y UX)
+- Todo centrado (títulos, subtítulos sin punto final, Cómo comprar, pie). Cada sección con su ícono: collares mariposa, resina flor, corbatines flor2, pulseras estrellita, tobilleras caracol (cowrie), anillos margarita. Se sacó la estrella con puntitos y la "caracola" tipo medusa (el "cosito" que no le gustaba).
+- Etiquetas de stock: "N unidades" (≥2) y "¡Única unidad!". Granada vendida (stock 0, agotada). Sin descripciones debajo de pulseras, tobillera y anillo; corbatines sí (terminación).
+- Resinas: Corazón con brillos, Corona de novia con bisel dorado, Corona de Cristo, Redondo con brillos, Corona de novia con bisel plateado, Hoja (los dos "Corona de novia" no van juntos). Se quitó el cuadrado con flor crema.
+- Legibilidad: tamaños de letra más grandes, chips de categorías grandes (2 columnas en celular), "¿Cómo comprar?", nota de stock más visible. Los cambios se ven en https://sempiterno-accesorios.netlify.app al hacer push.

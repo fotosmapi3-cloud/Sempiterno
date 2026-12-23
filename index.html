@@ -20,7 +20,7 @@
   --bg:#FBF3F1;
   --paper:#FFFFFF;
   --ink:#3A1F2B;
-  --ink-soft:#7A5A66;
+  --ink-soft:#6B4A57;
   --brand:#C4486A;
   --brand-deep:#9E3354;
   --blush:#F6E1E4;
@@ -47,7 +47,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .brand{justify-self:start}
 .brand img{height:56px;width:auto}
 .nav{display:flex;align-items:center;gap:22px}
-.nav a{text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-deep)}
+.nav a{text-decoration:none;font-size:15px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--brand-deep)}
 .nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .cart-btn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--brand);background:transparent;color:var(--brand-deep);padding:9px 16px;border-radius:999px;font-weight:700;font-size:14px}
 .cart-btn:hover{background:var(--brand);color:#fff}
@@ -66,11 +66,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero .wrap{display:block;text-align:center}
 .hero p.lead{margin-left:auto;margin-right:auto}
 .hero-actions{justify-content:center}
-.eyebrow{display:inline-block;background:var(--blush);color:var(--brand-deep);font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.eyebrow{display:inline-block;background:var(--blush);color:var(--brand-deep);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
 h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.01em;margin:16px 0 14px;color:var(--brand);text-wrap:balance}
-.hero p.lead{font-size:18px;color:var(--ink-soft);max-width:46ch;margin:0 auto 22px}
+.hero p.lead{font-size:20px;color:var(--ink-soft);max-width:46ch;margin:0 auto 22px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:700;font-size:15px;text-decoration:none;background:var(--brand);color:#fff;transition:background .15s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:14px 26px;min-height:48px;font-weight:700;font-size:16px;text-decoration:none;background:var(--brand);color:#fff;transition:background .15s}
 .btn:hover{background:var(--brand-deep)}
 .btn.ghost{background:transparent;color:var(--brand-deep);border:1.5px solid var(--brand)}
 .btn.ghost:hover{background:var(--blush)}
@@ -79,19 +79,21 @@ h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px
 
 /* Cinta de datos */
 .strip{border-block:1px solid var(--line);background:var(--paper)}
-.strip ul{list-style:none;margin:0 auto;padding:14px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;font-size:14px;color:var(--ink-soft)}
+.strip ul{list-style:none;margin:0 auto;padding:16px 0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 32px;font-size:16px;color:var(--ink)}
 .strip li{display:flex;align-items:center;gap:8px}
 .strip li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--brand)}
 
 /* Catalogo */
 .shop{padding:44px 0 20px}
 .shop h2,.how h2{font-family:var(--font-display);font-weight:700;font-size:clamp(28px,4vw,40px);margin:0 0 6px;color:var(--brand)}
-.shop .sub{margin:0 0 20px;color:var(--ink-soft);text-align:center}
+.shop .sub{margin:0 0 24px;color:var(--ink-soft);text-align:center;font-size:18px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .secnav .chip{text-decoration:none;color:var(--ink)}
-.secnav{justify-content:center;padding:18px 16px 4px;margin:0}
-.shop{scroll-margin-top:70px}
-.chip{border:1.5px solid var(--line);background:var(--paper);padding:8px 16px;border-radius:999px;font-size:14px;font-weight:500}
+.secnav{justify-content:center;gap:10px;padding:20px 16px 6px;margin:0}
+@media (max-width:620px){.secnav{display:grid;grid-template-columns:1fr 1fr}.secnav .chip{padding:10px 12px;font-size:16px;text-align:center}}
+[id]{scroll-margin-top:84px}
+.chip{border:1.5px solid var(--line);background:var(--paper);padding:12px 22px;min-height:48px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;font-size:17px;font-weight:500;transition:background .15s,border-color .15s}
+.chip:hover{background:var(--blush);border-color:var(--brand)}
 .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
 .grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
 .grid .card{width:calc((100% - 44px)/3)}
@@ -105,26 +107,26 @@ h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px
 .dots{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:center;gap:6px;pointer-events:none}
 .dots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.75);box-shadow:0 0 0 1px rgba(58,31,43,.25);transition:background .2s}
 .dots i.on{background:var(--brand)}
-.swipe{position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.9);color:var(--brand-deep);font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;pointer-events:none}
+.swipe{position:absolute;right:10px;bottom:10px;background:rgba(255,255,255,.92);color:var(--brand-deep);font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;pointer-events:none}
 .tag{position:absolute;top:10px;left:10px;white-space:nowrap;background:var(--brand);color:#fff;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
 .tag.ex{top:auto;left:auto;bottom:10px;right:10px;background:#fff;color:var(--ink-soft);border:1px dashed var(--ink-soft)}
 .soldout .photo img{filter:grayscale(1);opacity:.45}
 .soldout .photo::after{content:"Agotado";position:absolute;inset:0;display:grid;place-items:center;font-family:var(--font-display);font-weight:700;font-size:26px;color:var(--ink);letter-spacing:.02em}
 .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{margin:0;font-family:var(--font-display);font-weight:500;font-size:19px;line-height:1.2}
+.card h3{margin:0;font-family:var(--font-display);font-weight:500;font-size:21px;line-height:1.2}
 .card h3 small{display:block;font-family:var(--font-body);font-weight:400;font-size:13px;color:var(--ink-soft);margin-top:2px}
-.desc{margin:0;font-size:14px;color:var(--ink-soft)}
+.desc{margin:0;font-size:15px;color:var(--ink-soft)}
 .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
-.price strong{font-size:20px;color:var(--brand-deep)}
+.price strong{font-size:23px;color:var(--brand-deep)}
 .price s{color:var(--ink-soft);font-size:14px}
-.stock{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;margin-top:auto;padding-top:4px}
+.stock{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500;margin-top:auto;padding-top:4px}
 .stock .label{display:flex;align-items:center;gap:6px}
 .stock .label.low{color:var(--clay)}
 .stock .label.none{color:var(--ink-soft)}
 .beads{display:flex;flex-wrap:wrap;gap:4px}
 .beads i{width:10px;height:10px;border-radius:50%;background:var(--brand)}
 .beads i.gone{background:transparent;border:1.5px solid var(--line)}
-.card .btn{width:100%;padding:11px 14px;font-size:14px}
+.card .btn{width:100%;padding:12px 14px;font-size:16px}
 
 .care{padding:0 0 56px}
 .care-box{background:var(--blush);border-radius:18px;padding:22px 22px 18px}
@@ -132,23 +134,24 @@ h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px
 .care-box h2::before,.care-box h2::after{content:"";flex:1;max-width:140px;height:2px;background:linear-gradient(90deg,transparent,var(--brand));border-radius:2px}
 .care-box h2::after{transform:scaleX(-1)}
 .care-box h2 .fl{width:30px;height:30px;flex:none}
-.care-box .care-intro{text-align:center}
+.care-box .care-intro{text-align:center;font-size:18px}
+.care-box li{font-size:17px;margin-bottom:6px}
 .care-box p{margin:0 0 10px;font-size:15px;color:var(--ink)}
 .care-box ul{margin:0;padding-left:20px;font-size:15px;line-height:1.6}
 /* Como comprar */
 .how{padding:36px 0 56px}
 .steps{list-style:none;counter-reset:s;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media (max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
-.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;font-size:15px}
+.steps li{counter-increment:s;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 16px;font-size:16px}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blush);color:var(--brand-deep);font-family:var(--font-display);font-weight:700;margin-bottom:10px}
-.steps b{display:block;font-family:var(--font-display);font-weight:500;font-size:18px;margin-bottom:4px}
-.note{margin-top:18px;font-size:14px;color:var(--ink-soft)}
+.steps b{display:block;font-family:var(--font-display);font-weight:700;font-size:20px;margin-bottom:6px;color:var(--brand-deep)}
+.note{margin:22px auto 0;font-size:17px;color:var(--ink);max-width:60ch}
 
 /* Pie */
 footer{background:var(--paper);border-top:1px solid var(--line);padding:28px 0 40px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:center;text-align:center}
 footer img{height:64px;width:auto}
-footer p{margin:0;color:var(--ink-soft);font-size:14px}
+footer p{margin:0 0 4px;color:var(--ink);font-size:17px}
 footer a{color:var(--brand-deep);font-weight:700}
 
 /* Carrito */
@@ -163,8 +166,8 @@ footer a{color:var(--brand-deep);font-weight:700}
 .empty{padding:40px 0;text-align:center;color:var(--ink-soft)}
 .item{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
 .item img{width:64px;height:64px;border-radius:10px;object-fit:cover;background:var(--blush)}
-.item h4{margin:0;font-family:var(--font-display);font-weight:500;font-size:16px;line-height:1.2}
-.item small{color:var(--ink-soft);font-size:12px}
+.item h4{margin:0;font-family:var(--font-display);font-weight:500;font-size:18px;line-height:1.2}
+.item small{color:var(--ink-soft);font-size:14px}
 .qty{display:inline-flex;align-items:center;border:1.5px solid var(--line);border-radius:999px;margin-top:6px;background:var(--paper)}
 .qty button{border:0;background:transparent;width:32px;height:32px;font-size:18px;border-radius:50%}
 .qty button:disabled{opacity:.3;cursor:not-allowed}
@@ -173,16 +176,16 @@ footer a{color:var(--brand-deep);font-weight:700}
 .checkout{padding:14px 18px 18px;border-top:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;gap:10px}
 .total{display:flex;justify-content:space-between;align-items:baseline;font-size:15px}
 .total strong{font-family:var(--font-display);font-size:26px;color:var(--brand-deep);font-variant-numeric:tabular-nums}
-.field label{display:block;font-size:13px;font-weight:700;margin-bottom:4px}
+.field label{display:block;font-size:15px;font-weight:700;margin-bottom:4px}
 .field input[type=text]{width:100%;border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:var(--bg)}
 .opts{display:flex;gap:8px}
-.opts label{flex:1;display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:9px 10px;font-size:14px;cursor:pointer;background:var(--bg)}
+.opts label{flex:1;display:flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:10px;padding:12px 10px;font-size:16px;cursor:pointer;background:var(--bg)}
 .opts input{accent-color:var(--brand)}
 .opts label:has(input:checked){border-color:var(--brand);background:var(--blush)}
-.small{font-size:12px;color:var(--ink-soft);margin:0}
-.copy{background:transparent;border:0;color:var(--brand-deep);font-weight:700;font-size:13px;text-decoration:underline;text-underline-offset:3px;padding:4px}
+.small{font-size:14px;color:var(--ink-soft);margin:0}
+.copy{background:transparent;border:0;color:var(--brand-deep);font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:3px;padding:4px}
 
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:11px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:calc(100% - 32px);text-align:center}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:999px;font-size:16px;opacity:0;pointer-events:none;transition:.25s;z-index:60;max-width:calc(100% - 32px);text-align:center}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
@@ -201,6 +204,7 @@ footer a{color:var(--brand-deep);font-weight:700}
 .sep{display:block;width:min(420px,80%);height:20px;margin:0 auto 4px;color:var(--brand)}
 .shop h2{display:flex;align-items:center;justify-content:center;text-align:center;gap:10px}
 .how h2,.how .note,.steps li{text-align:center}
+@media (max-width:620px){.how .deco{display:none}.shop h2{flex-direction:column;gap:6px}.shop h2 span{text-wrap:balance}.card h3{font-size:19px}.card .body{padding:12px 12px 14px}}
 .steps li::before{margin-inline:auto}
 .shop h2 .fl{width:34px;height:34px;flex:none}
 .ola{display:block;width:100%;height:26px;color:#EBB5C4;margin:0}
@@ -237,6 +241,8 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
 <symbol id="ramita" viewBox="0 0 100 100"><path d="M20 94C30 60 50 36 84 10" fill="none" stroke="#D4476B" stroke-width="2.4" stroke-linecap="round"/>
 <g fill="#F4C3D0" stroke="#D4476B" stroke-width="1.5"><path d="M32 70c-12-2-16-12-14-18 10 0 16 8 14 18Z"/><path d="M42 54c-12 0-18-8-18-16 10-2 18 4 18 16Z"/><path d="M56 40c-4-12 2-20 10-22 4 10-2 18-10 22Z"/><path d="M68 26c-2-10 4-16 12-16 0 10-4 14-12 16Z"/><path d="M38 66c10-4 20 0 22 8-10 4-18 0-22-8Z"/></g></symbol>
 <symbol id="hoja" viewBox="0 0 100 100"><path d="M18 82C14 44 40 16 84 14 86 58 60 86 18 82Z" fill="#F4C3D0" stroke="#D4476B" stroke-width="3" stroke-linejoin="round"/><path d="M18 82C34 62 52 44 74 28" fill="none" stroke="#D4476B" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="estrellita" viewBox="0 0 100 100"><path d="M50 10l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4Z" fill="#F6BCCB" stroke="#C4486A" stroke-width="3" stroke-linejoin="round"/></symbol>
+<symbol id="caracol" viewBox="0 0 100 100"><g transform="rotate(-20 50 52)"><ellipse cx="50" cy="52" rx="29" ry="40" fill="#FBE3EA" stroke="#D4476B" stroke-width="3"/><path d="M50 15C45 38 45 66 52 89" fill="none" stroke="#D4476B" stroke-width="3" stroke-linecap="round"/><g stroke="#D4476B" stroke-width="2.4" stroke-linecap="round"><path d="M45 28l-8 1M45 38l-9 1M45 48l-10 1M45 58l-10 1M46 68l-9 1M48 78l-8 1"/><path d="M52 28l8-1M51 38l9-1M51 48l10-1M51 58l10-1M52 68l9-1M54 78l8-1"/></g></g></symbol>
 <symbol id="ondas" viewBox="0 0 400 20"><path d="M0 10q16-12 33 0t33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></symbol>
 </defs></svg>
 
@@ -254,12 +260,12 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
 
 <main id="inicio">
   <section class="hero">
-    <svg class="deco d1" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg><svg class="deco d2" viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg><svg class="deco d3" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor2"/></svg><svg class="deco d4" viewBox="0 0 100 100" aria-hidden="true"><use href="#caracola"/></svg><svg class="deco d5" viewBox="0 0 100 100" aria-hidden="true"><use href="#marg"/></svg><svg class="deco d6" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor5"/></svg><svg class="deco d7" viewBox="0 0 100 100" aria-hidden="true"><use href="#ramita"/></svg>
+    <svg class="deco d1" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg><svg class="deco d2" viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg><svg class="deco d3" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor2"/></svg><svg class="deco d4" viewBox="0 0 100 100" aria-hidden="true"><use href="#caracol"/></svg><svg class="deco d5" viewBox="0 0 100 100" aria-hidden="true"><use href="#marg"/></svg><svg class="deco d6" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor5"/></svg><svg class="deco d7" viewBox="0 0 100 100" aria-hidden="true"><use href="#ramita"/></svg>
     <div class="wrap">
       <div>
         <span class="eyebrow">Colección de relanzamiento</span>
         <h1>Volvemos a florecer</h1>
-        <p class="lead">Piezas únicas hechas a mano.</p>
+        <p class="lead">Piezas únicas hechas a mano</p>
         <div class="hero-actions">
           <a class="btn" href="#secciones">Ver lo que queda</a>
           <a class="btn ghost" href="#como-comprar">Cómo comprar</a>
@@ -284,7 +290,7 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
   <section class="how" id="como-comprar">
     <svg class="deco d8" viewBox="0 0 100 80" aria-hidden="true"><use href="#mariposa"/></svg>
     <div class="wrap">
-      <h2>Cómo comprar</h2>
+      <h2>¿Cómo comprar?</h2>
       <ol class="steps">
         <li><b>Elegí</b>Sumá tus favoritos al carrito.</li>
         <li><b>Mandá el pedido</b>Se abre WhatsApp con tu pedido ya escrito. Solo tenés que enviarlo.</li>
@@ -298,7 +304,7 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
     <div class="wrap">
       <div class="care-box">
         <h2><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>Cuidados<svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg></h2>
-        <p class="care-intro">Los collares están hechos a mano con tanza elástica.<br>Cuanto más cuidado y amor les des, más durabilidad van a tener.</p>
+        <p class="care-intro">Los collares están hechos a mano con tanza elástica.<br>Cuanto más cuidado y amor reciban, más durabilidad van a tener.</p>
         <ul>
           <li>No estirar el collar al ponerlo o sacarlo.</li>
           <li>Evitar usarlo para dormir, hacer deporte y bañarse.</li>
@@ -424,17 +430,16 @@ const PRODUCTOS_TODOS = [
   /* ---- Resina (cordón de gamuza negra) ---- */
   { id:"dije-corazon-lila", nombre:"Collar Corazón con brillos", categoria:"Collares de resina",
     desc:"Corazón de resina lila con brillos. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-corazon.jpg" },
+  { id:"dije-redondo-dorado", nombre:"Collar Corona de novia con bisel dorado", categoria:"Collares de resina",
+    desc:"Dije redondo con marco dorado y una flor amarilla. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-dorado.jpg" },
   { id:"dije-ovalo-rojo", nombre:"Collar Corona de Cristo", categoria:"Collares de resina",
     desc:"Óvalo de resina transparente con una flor prensada. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-ovalo.jpg" },
-  { id:"dije-hoja", nombre:"Collar Hoja", categoria:"Collares de resina",
-    desc:"Hoja de resina transparente con una flor seca. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-hoja.jpg" },
   { id:"dije-redondo-rosa", nombre:"Collar Redondo con brillos", categoria:"Collares de resina",
     desc:"Círculo de resina rosa con brillos. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-redondo.jpg" },
-  { id:"dije-redondo-dorado", nombre:"Collar Corona de novia, bisel dorado", categoria:"Collares de resina",
-    desc:"Dije redondo con marco dorado y una flor amarilla. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-dorado.jpg" },
-
-  { id:"dije-redondo-flor", nombre:"Collar Corona de novia, bisel plateado", categoria:"Collares de resina",
+  { id:"dije-redondo-flor", nombre:"Collar Corona de novia con bisel plateado", categoria:"Collares de resina",
     desc:"Dije redondo de resina transparente con una flor crema. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-redondo-flor.jpg" },
+  { id:"dije-hoja", nombre:"Collar Hoja", categoria:"Collares de resina",
+    desc:"Hoja de resina transparente con una flor seca. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-hoja.jpg" },
 
   /* ---- Corbatines ---- */
   { id:"corbatin-azul-corazones", nombre:"Corbatín Cuore", categoria:"Corbatines", nota:"Terminado con corazones de acrílico azul violáceo",
@@ -451,9 +456,9 @@ const PRODUCTOS_TODOS = [
     desc:"Mostacillas blancas y celestes entrelazadas, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/pulsera-azul-blanca2.jpg", fotos:["img/pulsera-azul-blanca2.jpg","img/pulsera-azul-blanca.jpg"] },
   { id:"pulsera-celeste", nombre:"Pulsera Cielo", categoria:"Pulseras",
     desc:"Cuentas celestes con detalles transparentes, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/pulsera-celeste.jpg", fotos:["img/pulsera-celeste.jpg","img/pulsera-celeste2.jpg"] },
-  { id:"tobillera-negra", nombre:"Tobillera Caracol", categoria:"Tobilleras", nota:"Mostacillas negras y un caracol",
+  { id:"tobillera-negra", nombre:"Tobillera Caracol", categoria:"Tobilleras",
     desc:"Mostacillas negras con un caracol colgante, elástica.", precio:3000, stock:1, stockInicial:1, foto:"img/tobillera-negra.jpg" },
-  { id:"anillo-rojo", nombre:"Anillo Granate", categoria:"Anillos", nota:"Piedra roja engarzada en plateado",
+  { id:"anillo-rojo", nombre:"Anillo Granate", categoria:"Anillos",
     desc:"Piedra roja veteada con base plateada.", precio:7000, stock:1, stockInicial:1, foto:"img/anillo-rojo.jpg", fotos:["img/anillo-rojo.jpg","img/anillo-rojo2.jpg"] },
   { oculto:true, id:"anillo-arcoiris", nombre:"Anillo multicolor", categoria:"Anillos",
     desc:"Mostacillas de colores, elástico y ajustable.", precio:4000, precioLanzamiento:3000, stock:1, stockInicial:1 },
@@ -503,18 +508,18 @@ for (const id of Object.keys(cart)) {
 const save = () => { try { localStorage.setItem("sempiterno-cart", JSON.stringify(cart)); } catch(e){} };
 
 const SECCIONES = [
-  { id:"collares", cat:"Collares", titulo:"Collares de mostacillas", sub:"Una colección de colores y combinaciones únicas." },
-  { id:"resina", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos con resina y flores, con cordón de gamuza negra incluido." },
-  { id:"corbatines", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Versátiles y originales, para usarlos como más te guste." },
-  { id:"pulseras", cat:"Pulseras", titulo:"Pulseras", sub:"Elásticas, se adaptan a la muñeca." },
-  { id:"tobilleras", cat:"Tobilleras", titulo:"Tobilleras", sub:"Cancheras y prácticas." },
-  { id:"anillos", cat:"Anillos", titulo:"Anillos", sub:"Un toque especial para tus manos." }
+  { id:"collares", icono:"mariposa", vb:"0 0 100 80", cat:"Collares", titulo:"Collares de mostacillas", sub:"Una colección de colores y combinaciones únicas" },
+  { id:"resina", icono:"flor", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos con resina y flores, con cordón de gamuza negra incluido" },
+  { id:"corbatines", icono:"flor2", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Versátiles y originales, para usarlos como más te guste" },
+  { id:"pulseras", icono:"estrellita", cat:"Pulseras", titulo:"Pulseras", sub:"Elásticas, se adaptan a la muñeca" },
+  { id:"tobilleras", icono:"caracol", cat:"Tobilleras", titulo:"Tobilleras", sub:"Cancheras y prácticas" },
+  { id:"anillos", icono:"marg", cat:"Anillos", titulo:"Anillos", sub:"Un toque especial para tus manos" }
 ];
 function renderSecciones(){
   const vis = SECCIONES.filter(s => PRODUCTOS.some(p => p.categoria === s.cat));
   $("#secnav").innerHTML = vis.map(s => `<a class="chip" href="#${s.id}">${s.titulo}</a>`).join("");
   $("#secciones").innerHTML = vis.map(s => `<section class="shop" id="${s.id}"><div class="wrap">
-    <h2><svg class="fl" viewBox="0 0 100 100" aria-hidden="true"><use href="#${["flor","flor2","marg","flor5"][vis.indexOf(s)%4]}"/></svg><span>${s.titulo}</span></h2><p class="sub">${s.sub}</p>
+    <h2><svg class="fl" viewBox="${s.vb||"0 0 100 100"}" aria-hidden="true"><use href="#${s.icono}"/></svg><span>${s.titulo}</span></h2><p class="sub">${s.sub}</p>
     <div class="grid">${PRODUCTOS.filter(p => p.categoria === s.cat).map(cardHTML).join("")}</div></div></section>`).join("");
 }
 
