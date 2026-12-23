@@ -109,3 +109,8 @@ Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, c
 - Etiquetas de stock: "N unidades" (≥2) y "¡Única unidad!". Granada vendida (stock 0, agotada). Sin descripciones debajo de pulseras, tobillera y anillo; corbatines sí (terminación).
 - Resinas: Corazón con brillos, Corona de novia con bisel dorado, Corona de Cristo, Redondo con brillos, Corona de novia con bisel plateado, Hoja (los dos "Corona de novia" no van juntos). Se quitó el cuadrado con flor crema.
 - Legibilidad: tamaños de letra más grandes, chips de categorías grandes (2 columnas en celular), "¿Cómo comprar?", nota de stock más visible. Los cambios se ven en https://sempiterno-accesorios.netlify.app al hacer push.
+
+## Actualización 2026-12-23 (noche)
+- Web: subtítulo del hero "Bienvenidxs a esta edición especial ♡". Íconos por sección: collares mariposa, resina flor prensada, corbatines infinito, pulseras estrellita, tobilleras sol (espiral con rayos), anillos joya; vieira (caracol de referencia) decorativa en el hero. Corbatines sin nota de terminación. Subtítulo resina: "Hechos con resina y flores prensadas (cordón de gamuza negro incluido)". Cómo comprar en 4 pasos numerados 01–04 con sus textos; Cuidados sin mariposas, solo líneas.
+- Tipografía mobile: títulos de sección en un renglón (~23px; resina/pulseras/tobilleras/anillos ~28px), subtítulos 13,5px, ancho máx. 26ch, íconos siempre al costado. Aprobado por ella.
+- Próximo: placa/anuncio de la web en Instagram (feed 1080×1440 + historia 1080×1920 con link), texto del anuncio, historias de los coloridos.
