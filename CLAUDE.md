@@ -96,3 +96,10 @@ Palabras clave para búsqueda (descripciones, Pinterest): multicolor, rainbow, c
 - Precios confirmados: resinas $10.000 (cordón de gamuza incluido, 1 u. de cada una); corbatines $12.000 (1 u. de cada uno), sin precio de lanzamiento.
 - Corbatines: visible multicolor y azul con corazones. Faltan fotos: el de caracoles (si es otro distinto al multicolor), el de mostacillas como Menta y el azul con dos bolitas.
 - Historias con cartelito de precio $7.000 hechas para los verdes. Lanzamiento de la web previsto para el 22/12: se publica en GitHub Pages desde la rama `claude/serene-cannon-x5o32k` (Settings > Pages).
+
+## Actualización 2026-12-22/23 (lanzamiento de la web)
+- **Web publicada en Netlify** (gratis): https://sempiterno-accesorios.netlify.app — se despliega sola con cada push a la rama `claude/serene-cannon-x5o32k` (hay un `netlify.toml` con `publish = "."`). Se eligió Netlify en vez de GitHub Pages para que el link no lleve el usuario de GitHub. Compra de prueba por WhatsApp: OK. Queda la etiqueta "Powered by Netlify" (plan gratis).
+- Precios: collares $7.000; **Océano, Marea, Cielo y Aurora $8.500**; resinas $10.000; corbatines $12.000; pulseras y tobillera $3.000; anillo granate $7.000.
+- Corbatines: **cuore** (corazones de acrílico azul violáceo), **caracola** (multicolor), **mosaico** (cuentas decoradas). Pulseras: **tramada** (azul y blanca), **cielo** (celeste). Tobillera **caracol**. Anillo **granate**. Nueva sección Tobilleras. Cada una 1 u. (a confirmar).
+- Cantidades: Bouquet 1, Mix 8, Cielo 1 (disponible). Cuidados y Cómo comprar reescritos a su gusto.
+- Pendiente: fotos/cantidades/precio de anillos de mostacillas (se perdieron, volver a pedir), foto del corbatín menta, mejor foto de Aqua, texto del anuncio de lanzamiento, historias de los coloridos, bajar stock a mano cuando venda.
