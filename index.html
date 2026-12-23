@@ -87,7 +87,9 @@ h1{font-family:var(--font-display);font-weight:700;font-size:clamp(38px,6vw,68px
 /* Catalogo */
 .shop{padding:44px 0 20px}
 .shop h2,.how h2{font-family:var(--font-display);font-weight:700;font-size:clamp(28px,4vw,40px);margin:0 0 6px;color:var(--brand)}
-.shop .sub{margin:0 0 24px;color:var(--ink-soft);text-align:center;font-size:18px}
+.shop .sub{margin:0 0 22px;color:var(--ink-soft);text-align:center;font-size:15px;text-wrap:balance}
+.sub span{white-space:nowrap}.sub .bar{font-style:normal;margin:0 10px;color:var(--brand)}
+@media (max-width:620px){.sub .bar{display:none}.sub span{display:block}}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
 .secnav .chip{text-decoration:none;color:var(--ink)}
 .secnav{justify-content:center;gap:10px;padding:20px 16px 6px;margin:0}
@@ -249,7 +251,7 @@ footer .deco{width:80px;right:3%;bottom:-6px;transform:rotate(-10deg);opacity:.8
 <symbol id="infinito" viewBox="0 0 100 100"><path d="M50 50C58 40 68 31 78 31 88 31 93 40 93 50S88 69 78 69C68 69 58 60 50 50S32 31 22 31C12 31 7 40 7 50S12 69 22 69C32 69 42 60 50 50Z" fill="none" stroke="#D4476B" stroke-width="6.5" stroke-linejoin="round"/><path d="M43 58L57 42" stroke="#D4476B" stroke-width="11" stroke-linecap="round"/></symbol>
 <symbol id="sol" viewBox="0 0 100 100"><path d="M52.0 50.0 L52.2 50.5 L52.2 51.2 L52.1 51.8 L51.7 52.5 L51.2 53.0 L50.5 53.5 L49.6 53.8 L48.6 53.8 L47.6 53.6 L46.7 53.1 L45.8 52.3 L45.1 51.3 L44.7 50.1 L44.6 48.8 L44.8 47.5 L45.3 46.1 L46.2 44.9 L47.4 43.9 L48.9 43.3 L50.6 42.9 L52.3 43.0 L54.0 43.6 L55.6 44.5 L57.0 45.9 L58.0 47.6 L58.6 49.5 L58.7 51.6 L58.3 53.8 L57.4 55.8 L55.9 57.6 L54.1 59.0 L51.9 60.0 L49.4 60.4 L46.9 60.2 L44.5 59.4 L42.2 58.0 L40.3 56.1 L38.9 53.7 L38.1 51.0 L38.0 48.1 L38.6 45.2 L39.8 42.4 L41.7 40.0 L44.2 38.1 L47.2 36.9 L50.4 36.3 L53.7 36.5 L56.9 37.6 L59.8 39.4 L62.3 41.9 L64.1 44.9 L65.1 48.4 L65.3 52.1 L64.6 55.7 L63.1 59.2 L60.7 62.2 L57.6 64.6 L54.0 66.3 L50.0 67.0" fill="none" stroke="#D4476B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M50.0 22.0C55.0 16.0 45.0 11.0 50.0 5.0M69.8 30.2C77.6 29.5 74.0 18.9 81.8 18.2M78.0 50.0C84.0 55.0 89.0 45.0 95.0 50.0M69.8 69.8C70.5 77.6 81.1 74.0 81.8 81.8M50.0 78.0C45.0 84.0 55.0 89.0 50.0 95.0M30.2 69.8C22.4 70.5 26.0 81.1 18.2 81.8M22.0 50.0C16.0 45.0 11.0 55.0 5.0 50.0M30.2 30.2C29.5 22.4 18.9 26.0 18.2 18.2" fill="none" stroke="#D4476B" stroke-width="5" stroke-linecap="round"/></symbol>
 <symbol id="corazon" viewBox="0 0 100 100"><path d="M50 86C20 62 10 44 10 31 10 19 19 12 30 12c8 0 15 5 20 13 5-8 12-13 20-13 11 0 20 7 20 19 0 13-10 31-40 55Z" fill="none" stroke="#D4476B" stroke-width="6" stroke-linejoin="round"/></symbol>
-<symbol id="vieira" viewBox="0 0 100 100"><path d="M50 88 L-6.5 58.0 Q-9.5 43.4 5.3 42.2 Q6.9 27.5 21.4 30.8 Q27.4 17.2 40.1 24.8 Q50.0 13.7 59.9 24.8 Q72.6 17.2 78.6 30.8 Q93.1 27.5 94.7 42.2 Q109.5 43.4 106.5 58.0 Z" fill="#FBE3EA" stroke="#D4476B" stroke-width="2.6" stroke-linejoin="round"/><path d="M50 84 L5.3 42.2M50 84 L21.4 30.8M50 84 L40.1 24.8M50 84 L59.9 24.8M50 84 L78.6 30.8M50 84 L94.7 42.2" fill="none" stroke="#D4476B" stroke-width="2" stroke-linecap="round"/><path d="M38 90l-4 6h32l-4-6" fill="#F6BCCB" stroke="#D4476B" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+<symbol id="vieira" viewBox="0 0 100 100"><path d="M50 80 L8.3 60.6 Q2.6 47.7 16.7 48.3 Q15.3 34.2 28.5 39.3 Q31.7 25.6 42.6 34.6 Q50.0 22.6 57.4 34.6 Q68.3 25.6 71.5 39.3 Q84.7 34.2 83.3 48.3 Q97.4 47.7 91.7 60.6 Z" fill="#FBE3EA" stroke="#D4476B" stroke-width="2.8" stroke-linejoin="round"/><path d="M50 78 L19.3 50.8M50 78 L30.2 42.6M50 78 L43.2 38.2M50 78 L56.8 38.2M50 78 L69.8 42.6M50 78 L80.7 50.8" fill="none" stroke="#D4476B" stroke-width="2.2" stroke-linecap="round"/><path d="M41 82Q50 77 59 82L62 93Q50 97 38 93Z" fill="#F6BCCB" stroke="#D4476B" stroke-width="2.6" stroke-linejoin="round"/></symbol>
 <symbol id="ondas" viewBox="0 0 400 20"><path d="M0 10q16-12 33 0t33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0 33 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke"/></symbol>
 </defs></svg>
 
@@ -449,11 +451,11 @@ const PRODUCTOS_TODOS = [
     desc:"Hoja de resina transparente con una flor seca. Con cordón de gamuza negra que se ajusta con nudo.", precio:10000, stock:1, stockInicial:1, foto:"img/resina-hoja.jpg" },
 
   /* ---- Corbatines ---- */
-  { id:"corbatin-azul-corazones", nombre:"Corbatín Cuore", categoria:"Corbatines", nota:"Terminado con corazones de acrílico azul violáceo",
+  { id:"corbatin-azul-corazones", nombre:"Corbatín Cuore", categoria:"Corbatines",
     desc:"Largo, de mostacillas azul grisáceo con dos corazones azules en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-corazones.jpg" },
-  { id:"corbatin-multicolor", nombre:"Corbatín Caracola", categoria:"Corbatines", nota:"Terminado con caracoles",
+  { id:"corbatin-multicolor", nombre:"Corbatín Caracola", categoria:"Corbatines",
     desc:"Largo, de mostacillas de colores con dos caracoles en las puntas. Se envuelve al cuello y se anuda.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-multicolor.jpg" },
-  { id:"corbatin-azul-bolitas", nombre:"Corbatín Mosaico", categoria:"Corbatines", nota:"Terminado con cuentas decoradas",
+  { id:"corbatin-azul-bolitas", nombre:"Corbatín Mosaico", categoria:"Corbatines",
     desc:"Largo, de mostacillas azul grisáceo con dos bolitas decoradas en las puntas.", precio:12000, stock:1, stockInicial:1, foto:"img/corbatin-azul-bolitas.jpg" },
   { oculto:true, id:"corbatin-verde", nombre:"Corbatín verde menta", categoria:"Corbatines",
     desc:"Largo, de cuentas facetadas verde menta con piedras en las puntas.", precio:12000, stock:1, stockInicial:1 },
@@ -515,9 +517,9 @@ for (const id of Object.keys(cart)) {
 const save = () => { try { localStorage.setItem("sempiterno-cart", JSON.stringify(cart)); } catch(e){} };
 
 const SECCIONES = [
-  { id:"collares", icono:"mariposa", vb:"0 0 100 80", cat:"Collares", titulo:"Collares de mostacillas", sub:"Una colección de colores<br>y combinaciones únicas" },
-  { id:"resina", icono:"florprensada", cat:"Collares de resina", titulo:"Collares de resina", sub:"Hechos con resina y flores prensadas<br>cordón de gamuza negro incluido" },
-  { id:"corbatines", icono:"infinito", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Versátiles y originales<br>para usarlos como más te guste" },
+  { id:"collares", icono:"mariposa", vb:"0 0 100 80", cat:"Collares", titulo:"Collares de mostacillas", sub:"Una colección de colores y combinaciones únicas" },
+  { id:"resina", icono:"florprensada", cat:"Collares de resina", titulo:"Collares de resina", sub:"<span>Hechos con resina y flores prensadas</span><i class=\"bar\">|</i><span>cordón de gamuza negro incluido</span>" },
+  { id:"corbatines", icono:"infinito", cat:"Corbatines", titulo:"Corbatines de mostacillas", sub:"Versátiles y originales para usarlos como más te guste" },
   { id:"pulseras", icono:"estrellita", cat:"Pulseras", titulo:"Pulseras", sub:"Elásticas, se adaptan a la muñeca" },
   { id:"tobilleras", icono:"sol", cat:"Tobilleras", titulo:"Tobilleras", sub:"Cancheras y prácticas" },
   { id:"anillos", icono:"joya", cat:"Anillos", titulo:"Anillos", sub:"Un toque especial para tus manos" }
