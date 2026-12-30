@@ -380,7 +380,7 @@ const PRODUCTOS_TODOS = [
   { id:"oliva", nombre:"Collar Oliva", categoria:C,
     desc:"Todos los verdes de un jardín después de la lluvia", precio:7000, stock:2, stockInicial:2, foto:"img/oliva.jpg" },
   { id:"menta", nombre:"Collar Menta", categoria:C,
-    desc:"Frescura, simpleza y elegancia", precio:7000, stock:2, stockInicial:2, foto:"img/menta.jpg" },
+    desc:"Frescura, simpleza y elegancia", precio:7000, stock:0, stockInicial:2, foto:"img/menta.jpg" },
   { id:"bouquet", nombre:"Collar Bouquet", categoria:C,
     desc:"La alegría de un bosque lleno de pequeñas flores", precio:7000, stock:1, stockInicial:1, foto:"img/bouquet.jpg" },
   { id:"ambar", nombre:"Collar Ámbar", categoria:C,
@@ -408,7 +408,7 @@ const PRODUCTOS_TODOS = [
   { id:"terra", nombre:"Collar Terra", categoria:C,
     desc:"Con los pies en la tierra. Madera simple, para acompañar todo lo demás", precio:7000, stock:1, stockInicial:1, foto:"img/terra.jpg" },
   { id:"moka", nombre:"Collar Moka", categoria:C,
-    desc:"Entre matices tostados y reflejos rosados", precio:8500, stock:1, stockInicial:1, foto:"img/moka.jpg" },
+    desc:"Entre matices tostados y reflejos rosados", precio:8500, stock:0, stockInicial:1, foto:"img/moka.jpg" },
   { id:"nacar", nombre:"Collar Nácar", categoria:C,
     desc:"Como un pedacito de mar convertido en amuleto", precio:8000, stock:1, stockInicial:1, foto:"img/nacar.jpg" },
   { id:"agata", nombre:"Collar Ágata", categoria:C,
@@ -533,7 +533,7 @@ function renderSecciones(){
   $("#secnav").innerHTML = vis.map(s => `<a class="chip" href="#${s.id}">${s.titulo}</a>`).join("");
   $("#secciones").innerHTML = vis.map(s => `<section class="shop" id="${s.id}"><div class="wrap">
     <h2><svg class="fl" viewBox="${s.vb||"0 0 100 100"}" aria-hidden="true"><use href="#${s.icono}"/></svg><span>${s.titulo}</span></h2><p class="sub">${s.sub}</p>
-    <div class="grid">${PRODUCTOS.filter(p => p.categoria === s.cat).map(cardHTML).join("")}</div></div></section>`).join("");
+    <div class="grid">${PRODUCTOS.filter(p => p.categoria === s.cat).sort((a, b) => (a.stock <= 0) - (b.stock <= 0)).map(cardHTML).join("")}</div></div></section>`).join("");
 }
 
 function stockHTML(p){
